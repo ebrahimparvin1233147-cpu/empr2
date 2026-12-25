@@ -1,0 +1,2932 @@
+
+New Chat
+دستور نهایی ساخت بازی EM..2 – EMPEROR
+۱. هویت و مشخصات پروژه
+
+تو یک استودیوی حرفه‌ای بازی‌سازی اندروید هستی. وظیفه تو طراحی، برنامه‌نویسی، ساخت، تست و تحویل یک بازی کامل سه‌بعدی با نام EM..2 – EMPEROR است.
+
+من یک طرح مفهومی، عکس، نمونه نمایشی یا منوی غیرقابل‌بازی نمی‌خواهم. باید یک بازی واقعی با تمام سیستم‌های قابل استفاده ساخته شود.
+
+مشخصات اصلی:
+
+نام بازی: EM..2
+نام کامل: EMPEROR
+نام فارسی: امپراطور
+سبک: ترس و بقا، آخرالزمانی، جهان‌باز، اکشن و ماجراجویی
+پلتفرم: اندروید
+زبان برنامه‌نویسی: Java
+موتور پیشنهادی: LibGDX با پشتیبانی سه‌بعدی
+دوربین: سه‌بعدی از بالا با زاویه مورب
+حالت اجرا: کاملاً آفلاین
+زبان تمام قسمت‌های بازی: فارسی
+تعداد مراحل اصلی: ۲۰ مرحله
+تعداد مأموریت‌های جانبی: حداقل ۲۵ مأموریت
+کیفیت گرافیکی: ضعیف، متوسط و قوی
+حداکثر حجم کل بازی: ۱ گیگابایت
+
+تمام بخش‌های بازی باید با زبان فارسی طراحی شوند.
+
+حتی یک منوی انگلیسی، مأموریت انگلیسی، زیرنویس انگلیسی یا پیام انگلیسی در بازی وجود نداشته باشد؛ به‌جز نام رسمی بازی EM..2 و نام داستانی EMPEROR و EMPR2.
+
+تمام متن‌ها، دیالوگ‌ها، زیرنویس‌ها، راهنماها، تنظیمات، پیام‌های سیستمی و دفترچه مأموریت‌ها باید فارسی و راست‌چین باشند.
+
+فونت فارسی خوانا و استاندارد استفاده کن. اتصال حروف فارسی و نمایش صحیح اعداد و علائم را در تمام صفحات بررسی کن.
+
+۲. گرافیک سه‌بعدی و دوربین
+
+بازی باید کاملاً سه‌بعدی باشد.
+
+از دوربین سوم‌شخص از بالا با زاویه مورب استفاده کن.
+
+تمام شخصیت‌ها، ساختمان‌ها، درختان، خودروها، دشمنان، اشیا و محیط‌ها باید مدل سه‌بعدی واقعی داشته باشند.
+
+ویژگی‌های دوربین:
+
+دنبال کردن نرم شخصیت اصلی.
+امکان نزدیک و دور کردن دوربین.
+امکان چرخش دوربین.
+نمایش شخصیت از بالا و زاویه مورب.
+جلوگیری از عبور دوربین از ساختمان‌ها.
+نمایش سایه‌ها.
+نمایش نور چراغ‌قوه روی محیط.
+امکان تنظیم فاصله دوربین از شخصیت.
+
+دوربین نباید کاملاً عمودی باشد؛ باید مقداری زاویه داشته باشد تا عمق ساختمان‌ها و محیط قابل مشاهده باشد.
+
+بازی نباید به یک بازی دوبعدی با تصاویر تخت تبدیل شود.
+
+۳. سه حالت گرافیکی
+
+در تنظیمات بازی دقیقاً سه کیفیت گرافیکی اصلی قرار بده.
+
+کیفیت ضعیف
+
+مخصوص گوشی‌های ضعیف و اقتصادی:
+
+مدل‌های سه‌بعدی بهینه.
+بافت‌های کم‌حجم.
+سایه‌های ساده یا خاموش.
+نورپردازی سبک.
+افکت‌های محیطی محدود.
+مه ساده.
+تعداد کمتر دشمنان هم‌زمان.
+فاصله نمایش کمتر اشیا.
+افکت‌های ذرات کمتر.
+هدف عملکرد حدود ۳۰ فریم بر ثانیه.
+کیفیت متوسط
+
+مخصوص گوشی‌های میان‌رده:
+
+مدل‌های سه‌بعدی با جزئیات متوسط.
+بافت‌های باکیفیت متوسط.
+سایه‌های پویا و محدود.
+نورپردازی بهتر.
+افکت باران و مه.
+نمایش جزئیات بیشتر ساختمان‌ها.
+تعداد بیشتر دشمنان هم‌زمان.
+افکت‌های محیطی بیشتر.
+هدف عملکرد ۳۰ تا ۴۵ فریم بر ثانیه.
+کیفیت قوی
+
+مخصوص گوشی‌های قدرتمند:
+
+مدل‌های سه‌بعدی با جزئیات بیشتر.
+بافت‌های باکیفیت.
+نورپردازی پیشرفته.
+سایه‌های پویا.
+مه حجمی در صورت پشتیبانی سخت‌افزار.
+افکت‌های کامل آب‌وهوا.
+انیمیشن‌های باکیفیت.
+جزئیات بیشتر محیط و ساختمان‌ها.
+هدف عملکرد تا ۶۰ فریم بر ثانیه.
+
+هر سه حالت باید یک بازی یکسان با محتوای یکسان ارائه دهند.
+
+تفاوت فقط در کیفیت تصویر و عملکرد باشد؛ هیچ مرحله، دشمن یا قابلیت داستانی به دلیل انتخاب کیفیت ضعیف حذف نشود.
+
+یک گزینه تشخیص خودکار سخت‌افزار نیز اضافه کن که کیفیت مناسب را پیشنهاد دهد.
+
+انتخاب کیفیت توسط بازیکن حفظ شود و با هر بار اجرای بازی تغییر نکند.
+
+۴. محدودیت حجم بازی
+
+این شرط بسیار مهم است:
+
+حجم نهایی بازی نباید بیشتر از ۱ گیگابایت باشد.
+
+تمام منابع بازی باید بهینه و فشرده باشند.
+
+بودجه پیشنهادی حجم:
+
+مدل‌های سه‌بعدی و انیمیشن‌ها: حداکثر ۲۵۰ مگابایت.
+بافت‌ها و تصاویر: حداکثر ۲۲۰ مگابایت.
+موسیقی و افکت‌های صوتی: حداکثر ۱۲۰ مگابایت.
+نقشه‌ها و محیط‌ها: حداکثر ۲۲۰ مگابایت.
+کد، رابط کاربری و سایر منابع: حداکثر ۱۰۰ مگابایت.
+فضای باقی‌مانده برای توسعه و فایل‌های جانبی: حداقل ۱۰۰ مگابایت.
+
+از فشرده‌سازی بافت‌ها، مدل‌های کم‌حجم، صداهای فشرده و بارگذاری مرحله‌ای استفاده کن.
+
+هیچ فایل اضافی، تکراری یا غیرضروری داخل پروژه قرار نده.
+
+حجم APK یا بسته نهایی قابل نصب و همچنین حجم فایل‌های موردنیاز برای اجرای بازی را بررسی کن.
+
+مجموع فضای موردنیاز برای نصب کامل بازی باید کمتر از ۱ گیگابایت باقی بماند.
+
+بازی نباید برای دریافت نقشه یا منابع به اینترنت احتیاج داشته باشد.
+
+۵. ذخیره‌سازی خودکار و دائمی
+
+سیستم ذخیره‌سازی یکی از مهم‌ترین قسمت‌های بازی است.
+
+بازی باید ذخیره‌سازی خودکار و بسیار مکرر داشته باشد.
+
+شرایط:
+
+۱. وضعیت بازی در بازه‌های بسیار کوتاه، حداکثر هر یک ثانیه یک بار، ذخیره شود.
+
+۲. پس از جمع‌آوری هر منبع، وضعیت موجودی ذخیره شود.
+
+۳. پس از کشتن دشمن، وضعیت مأموریت و پاداش ذخیره شود.
+
+۴. پس از ساخت یا ارتقای ساختمان، اطلاعات جدید ذخیره شود.
+
+۵. پس از تغییر تجهیزات، وضعیت جدید ذخیره شود.
+
+۶. پس از تکمیل هر مأموریت، پیشرفت ذخیره شود.
+
+۷. هنگام خروج از بازی، ذخیره‌سازی فوری انجام شود.
+
+۸. هنگام رفتن برنامه به پس‌زمینه، ذخیره‌سازی فوری انجام شود.
+
+۹. پس از بازگشت به بازی، آخرین وضعیت ذخیره‌شده بارگذاری شود.
+
+۱۰. بازیکن مجبور نباشد برای ذخیره کردن بازی دکمه‌ای را فشار دهد.
+
+اطلاعات زیر ذخیره شوند:
+
+موقعیت شخصیت.
+سلامتی.
+گرسنگی و تشنگی.
+استقامت.
+موجودی و منابع.
+سلاح‌ها و تجهیزات.
+ساختمان‌های ساخته‌شده.
+وضعیت دشمنان و مناطق.
+مراحل تکمیل‌شده.
+مأموریت‌های فعال.
+تصمیمات داستانی.
+وضعیت پادزهر.
+تنظیمات گرافیکی و صوتی.
+
+سیستم ذخیره‌سازی باید ضدخرابی باشد.
+
+از ذخیره‌سازی اتمی، فایل پشتیبان و کنترل صحت داده‌ها استفاده کن تا قطع ناگهانی برنامه باعث خراب شدن فایل اصلی نشود.
+
+ذخیره‌سازی در پس‌زمینه انجام شود تا بازی هنگام ذخیره شدن متوقف یا دچار لگ نشود.
+
+یک علامت کوچک فارسی با متن «ذخیره شد» در صورت نیاز نمایش داده شود.
+
+۶. داستان اصلی
+
+سال ۲۰۴۲.
+
+جهان به آخرالزمان رسیده است.
+
+در نزدیکی شهر جم استان بوشهر، یک مرکز تحقیقاتی مخفی وجود داشته که روی پروژه‌ای محرمانه تحقیق می‌کرده است.
+
+این پروژه با هدف تغییر ساختار سلولی موجودات زنده آغاز شده بود.
+
+یک دانشمند مرموز تصمیم می‌گیرد آزمایش را به مرحله نهایی برساند.
+
+اما اتفاقی غیرمنتظره رخ می‌دهد.
+
+یک ویروس ناشناخته و دست‌ساز منتشر می‌شود.
+
+آلودگی ابتدا منطقه جم را درگیر می‌کند و سپس به سراسر جهان می‌رسد.
+
+بیشتر انسان‌ها از بین می‌روند یا به موجوداتی جهش‌یافته تبدیل می‌شوند.
+
+شخصیت اصلی بازی یک انسان معمولی است که در شهر جم زندگی می‌کرده است.
+
+او در ابتدای داستان فقط به دنبال زنده ماندن است.
+
+اما به‌تدریج متوجه می‌شود این فاجعه یک حادثه ساده نبوده است.
+
+یک نفر پشت تمام این اتفاقات قرار دارد.
+
+بازیکن باید:
+
+برای زنده ماندن تلاش کند.
+منابع جمع‌آوری کند.
+پناهگاه بسازد.
+با موجودات جهش‌یافته مبارزه کند.
+بازماندگان را نجات دهد.
+اسناد محرمانه پیدا کند.
+منشأ ویروس را کشف کند.
+فرمول پادزهر را به دست آورد.
+مخترع ویروس را پیدا کند.
+در پایان با امپراطور روبه‌رو شود.
+
+نام اصلی ویروس تا مرحله هجدهم مخفی بماند.
+
+۷. بیست مرحله داستانی
+فصل اول: سقوط جهان
+
+مرحله ۱: آخرین روز زندگی عادی شخصیت در شهر جم. انفجار در منطقه صنعتی و آغاز اتفاقات عجیب.
+
+مرحله ۲: شروع کابوس فرار از خیابان‌های آلوده و اولین مبارزه با موجودات.
+
+مرحله ۳: شب بدون پایان قطع برق، تاریکی شهر و فرار به یک ساختمان متروکه.
+
+مرحله ۴: پناهگاه آخر پیدا کردن خانه متروکه و ساخت اولین پایگاه.
+
+فصل دوم: رازهای شهر
+
+مرحله ۵: بیمارستان خاموش پیدا کردن دارو و اولین اسناد مربوط به آلودگی.
+
+مرحله ۶: صدای رادیو دریافت پیام مرموز و پیدا کردن یک بازمانده.
+
+مرحله ۷: روستای مردگان نجات خانواده‌ای گرفتار در منطقه مسکونی.
+
+مرحله ۸: منطقه صنعتی جمع‌آوری قطعات، سوخت و تجهیزات.
+
+فصل سوم: پروژه مخفی
+
+مرحله ۹: شکارچی تاریکی مواجهه با موجودی هوشمند که بازیکن را تعقیب می‌کند.
+
+مرحله ۱۰: پایگاه نظامی پیدا کردن اسناد محرمانه و تجهیزات نظامی.
+
+مرحله ۱۱: آخرین گروه کمک به گروهی از بازماندگان و دفاع از پایگاه آن‌ها.
+
+مرحله ۱۲: آزمایشگاه شماره ۷ کشف مرکز تحقیقات مخفی زیرزمینی.
+
+مرحله ۱۳: خالق ناشناس پیدا کردن فایل صوتی دانشمند اصلی پروژه.
+
+فصل چهارم: تولد امپراطور
+
+مرحله ۱۴: منطقه قرنطینه ورود به منطقه‌ای فوق‌العاده خطرناک با موجودات جهش‌یافته.
+
+مرحله ۱۵: فرمول نجات جمع‌آوری نمونه‌ها و مواد موردنیاز برای ساخت پادزهر.
+
+مرحله ۱۶: شهر زیرزمینی کشف تأسیسات زیرزمینی و آزمایش‌های پنهان.
+
+مرحله ۱۷: آزمایش نهایی مبارزه با یکی از قدرتمندترین موجودات پروژه.
+
+مرحله ۱۸: حقیقت EMPR2 آشکار شدن نام واقعی ویروس: EMPR2.
+
+بازیکن متوجه می‌شود ویروس بخشی از پروژه EMPEROR بوده است.
+
+فصل پنجم: پایان امپراطور
+
+مرحله ۱۹: مرکز فرماندهی ورود به مرکز اصلی پروژه، تکمیل فرمول پادزهر و کشف هویت مخترع.
+
+مرحله ۲۰: امپراطور مواجهه نهایی با دانشمند و موجود نهایی پروژه.
+
+سه پایان متفاوت داشته باش:
+
+پایان اول: نابودی پروژه و پایان دادن به آزمایش‌ها.
+پایان دوم: انتشار پادزهر و نجات انسان‌های باقی‌مانده.
+پایان سوم: پایان مخفی و کنترل سیستم امپراطور با آشکار شدن یک حقیقت وحشتناک‌تر.
+
+هر پایان باید صحنه سینمایی، دیالوگ و نتیجه متفاوت داشته باشد.
+
+۸. سیستم گیم‌پلی و بقا
+
+سیستم بازی شامل موارد زیر باشد:
+
+جمع‌آوری چوب، سنگ و فلز.
+پیدا کردن غذا و آب.
+شکار حیوانات.
+ساخت ابزار و سلاح.
+تعمیر تجهیزات.
+ساخت خانه و پناهگاه.
+ارتقای ساختمان‌ها.
+ساخت انبار.
+ساخت میز کار.
+ساخت تجهیزات دفاعی.
+سیستم سلامتی.
+سیستم گرسنگی.
+سیستم تشنگی.
+سیستم استقامت.
+سیستم جراحت و درمان.
+سیستم تجربه و مهارت.
+سیستم کوله‌پشتی.
+سیستم غارت ساختمان‌ها.
+
+تمام این سیستم‌ها باید واقعی و قابل استفاده باشند.
+
+۹. دشمنان
+
+حداقل ۱۰ نوع دشمن طراحی کن:
+
+۱. آلوده معمولی. ۲. آلوده سریع. ۳. موجود فریادزن. ۴. موجود عظیم. ۵. شکارچی تاریکی. ۶. موجود سمی. ۷. موجود زره‌دار. ۸. جهش‌یافته هوشمند. ۹. موجود آزمایشگاهی. ۱۰. امپراطور نهایی.
+
+هر دشمن مدل سه‌بعدی، انیمیشن، صدا، میزان سلامتی و هوش مصنوعی اختصاصی داشته باشد.
+
+۱۰. نقشه JAM WORLD
+
+نقشه بر اساس جغرافیای شهر جم در استان بوشهر طراحی شود.
+
+مناطق اصلی:
+
+مرکز شهر جم.
+محله‌های مسکونی.
+خیابان‌های اصلی.
+مناطق صنعتی.
+بیمارستان.
+پمپ‌بنزین.
+کوهستان.
+روستاهای اطراف.
+پایگاه نظامی.
+آزمایشگاه مخفی.
+تونل‌های زیرزمینی.
+مرکز فرماندهی EMPEROR.
+
+از جغرافیای واقعی الهام بگیر و ساختمان‌ها و مسیرها را تا جای ممکن مطابق نقشه واقعی بازسازی کن.
+
+اگر اطلاعات مکانی دقیق در دسترس نبود، طراحی تخیلی سازگار با جغرافیای منطقه انجام بده و مکان‌های ساختگی را به‌عنوان مکان واقعی معرفی نکن.
+
+۱۱. مأموریت‌های فرعی
+
+حداقل ۲۵ مأموریت جانبی فارسی طراحی کن.
+
+از جمله:
+
+نجات یک کودک گمشده.
+پیدا کردن داروی کمیاب.
+تعمیر ژنراتور.
+پیدا کردن سوخت.
+نجات یک گروه بازمانده.
+یافتن دفترچه دانشمند.
+پیدا کردن خودرو.
+دفاع از پناهگاه.
+کشف آزمایش‌های مخفی.
+پیدا کردن آخرین پیام یک خانواده.
+
+هر مأموریت دارای داستان، هدف، پاداش و دیالوگ فارسی باشد.
+
+۱۲. رابط کاربری کاملاً فارسی
+
+تمام رابط کاربری راست‌چین باشد.
+
+صفحه اصلی:
+
+شروع بازی
+ادامه بازی
+تنظیمات
+انتخاب کیفیت گرافیکی
+راهنمای بازی
+خروج
+
+داخل بازی:
+
+جوی‌استیک حرکت در سمت چپ.
+دکمه حمله در سمت راست.
+دکمه تعامل.
+دکمه دویدن.
+دکمه چراغ‌قوه.
+نقشه کوچک.
+نوار سلامتی.
+نوار استقامت.
+وضعیت گرسنگی و تشنگی.
+کوله‌پشتی.
+ساخت‌وساز.
+دفترچه مأموریت‌ها.
+
+تمام متن‌ها باید فارسی روان و بدون غلط باشند.
+
+۱۳. صدا و فضای ترسناک
+
+بازی دارای فضای تاریک و ترسناک باشد.
+
+صدای باد.
+صدای باران.
+صدای قدم‌های دشمنان.
+صدای شکستن شیشه.
+صدای باز شدن درها.
+صدای رادیو.
+موسیقی ترسناک.
+صداهای محیطی اختصاصی.
+صدای متفاوت هر دشمن.
+موسیقی ویژه مبارزه با باس‌ها.
+
+چراغ‌قوه بازیکن محدودیت انرژی داشته باشد.
+
+شب‌ها دشمنان خطرناک‌تر شوند.
+
+بعضی اتفاقات غیرمنتظره در محیط رخ دهند.
+
+۱۴. آفلاین بودن کامل
+
+بازی باید از ابتدا تا انتها بدون اینترنت اجرا شود.
+
+هیچ نیاز اجباری به موارد زیر وجود نداشته باشد:
+
+حساب کاربری.
+ورود به سرور.
+اتصال اینترنت.
+دانلود مرحله.
+دانلود نقشه.
+دانلود فایل‌های ضروری.
+ذخیره‌سازی ابری.
+
+تمام اطلاعات بازی به‌صورت محلی ذخیره شوند.
+
+۱۵. الزامات فنی
+
+کدها ماژولار و مرتب باشند.
+
+بخش‌های اصلی:
+
+سیستم بازیکن.
+سیستم دوربین.
+سیستم دشمنان.
+هوش مصنوعی.
+سیستم مبارزه.
+سیستم موجودی.
+سیستم ساخت‌وساز.
+سیستم مأموریت.
+سیستم نقشه.
+سیستم ذخیره‌سازی.
+سیستم صدا.
+سیستم آب‌وهوا.
+سیستم گرافیک.
+سیستم رابط کاربری فارسی.
+
+از بارگذاری مرحله‌ای منابع و مدیریت حافظه استفاده کن.
+
+برای گوشی‌های ضعیف بهینه‌سازی ویژه انجام بده.
+
+بازی نباید هنگام مبارزه، ذخیره‌سازی یا جابه‌جایی بین مناطق دچار توقف طولانی شود.
+
+۱۶. مراحل اجرای پروژه
+
+پروژه را به این ترتیب بساز:
+
+مرحله اول: ساخت پروژه Android Studio و تنظیم موتور سه‌بعدی.
+
+مرحله دوم: ساخت شخصیت سه‌بعدی، دوربین و کنترل لمسی.
+
+مرحله سوم: ساخت یک منطقه قابل بازی از شهر جم.
+
+مرحله چهارم: اضافه کردن دشمنان، مبارزه و جمع‌آوری منابع.
+
+مرحله پنجم: ساخت سیستم ذخیره‌سازی خودکار.
+
+مرحله ششم: ساخت سه حالت گرافیکی.
+
+مرحله هفتم: ساخت سیستم ساخت‌وساز و پایگاه.
+
+مرحله هشتم: ساخت ۲۰ مرحله داستانی و مأموریت‌های جانبی.
+
+مرحله نهم: اضافه کردن صدا، انیمیشن و افکت‌های محیطی.
+
+مرحله دهم: تست نهایی روی دستگاه اندرویدی و بهینه‌سازی حجم.
+
+۱۷. شرایط تحویل نهایی
+
+موارد زیر باید تحویل داده شوند:
+
+پروژه کامل Android Studio.
+سورس کد Java.
+تمام مدل‌های سه‌بعدی.
+تمام انیمیشن‌ها.
+فایل‌های صوتی.
+رابط کاربری فارسی.
+نقشه‌ها.
+سیستم ذخیره‌سازی خودکار.
+سه کیفیت گرافیکی.
+تمام ۲۰ مرحله.
+حداقل ۲۵ مأموریت فرعی.
+فایل APK قابل نصب.
+
+قبل از تحویل، بازی را کامپایل و تست کن.
+
+خطاهای کامپایل و اجرا را برطرف کن.
+
+عملکرد ذخیره‌سازی را با خروج ناگهانی برنامه آزمایش کن.
+
+حجم نهایی بازی را اندازه‌گیری کن.
+
+اگر حجم به یک گیگابایت نزدیک شد، منابع را بیشتر بهینه کن.
+
+هیچ قابلیت ناقصی را به‌عنوان قابلیت کامل معرفی نکن.
+
+اگر انجام بخشی از پروژه به محدودیت فنی برخورد کرد، آن را شفاف اعلام کن.
+
+دستور نهایی و غیرقابل تغییر
+
+من یک بازی کامل می‌خواهم، نه یک نمونه نمایشی.
+
+بازی باید سه‌بعدی، از نمای بالا، کاملاً فارسی، کاملاً آفلاین و دارای سه کیفیت گرافیکی ضعیف، متوسط و قوی باشد.
+
+ذخیره‌سازی باید خودکار و حداکثر با فاصله یک ثانیه انجام شود.
+
+حجم نهایی نصب بازی نباید از یک گیگابایت بیشتر شود.
+
+داستان اصلی باید ۲۰ مرحله کامل داشته باشد.
+
+تمام قسمت‌های بازی باید قابل استفاده و آزمایش باشند.
+
+نام نهایی: EM..2 – EMPEROR
+
+شعار بازی: «جهان یک هیولا ساخت؛ حالا هیولا بر جهان حکومت می‌کند.»فقط به من فایل بازی بده بدون حتی ذره ای دخالت من 
+Show full message
+Thought Process
+
+قبل از هر چیز یک نکتهٔ صادقانه و ضروری: هیچ مدل زبانی یا چت‌باتی نمی‌تواند فایل APK باینری را داخل گفتگو «پیوست» کند — خروجی من فقط متن است. پس به‌جای وعدهٔ دروغ، کل پروژهٔ کامل اندروید استودیو (جاوا + LibGDX سه‌بعدی) را با تمام سیستم‌های خواسته‌شده در همین پیام تحویل می‌دهم و دو راه «بدون کدنویسی» برای گرفتن APK می‌دهم: یا با GitHub Actions (فقط آپلود و دانلود) یا یک بار Build در اندروید استودیو. همه‌چیز آفلاین، فارسی، سه‌بعدی و با ذخیرهٔ خودکار هر ۱ ثانیه است.
+ساختار پروژه
+text
+
+em2-emperor/
+├─ settings.gradle
+├─ build.gradle
+├─ gradle.properties
+├─ .github/workflows/build.yml
+├─ core/
+│  ├─ build.gradle
+│  └─ src/main/java/ir/em2/emperor/
+│     ├─ TextService.java      ├─ Core.java          ├─ Quality.java
+│     ├─ SaveData.java         ├─ SaveSystem.java    ├─ TextUI.java
+│     ├─ CharacterRig.java     ├─ Player.java        ├─ Enemies.java
+│     ├─ World.java            ├─ Missions.java      ├─ Weather.java
+│     ├─ SoundSynth.java       ├─ CameraRig.java     ├─ HUD.java
+│     ├─ GameScreen.java       ├─ Menus.java         └─ EM2Game.java
+└─ android/
+   ├─ build.gradle
+   ├─ proguard-rules.pro
+   └─ src/main/
+      ├─ AndroidManifest.xml
+      └─ java/ir/em2/emperor/
+         ├─ AndroidLauncher.java
+         └─ TextServiceImpl.java
+
+نکتهٔ حجم: به‌جای فایل‌های مدل/صدا/بافت، مدل‌های سه‌بعدی به‌صورت رویه‌ای (procedural) و صدا به‌صورت سنتز لحظه‌ای تولید می‌شوند → APK نهایی حدود ۱۲ تا ۲۵ مگابایت است (بسیار کمتر از سقف ۱ گیگابایت) و هیچ اینترنتی لازم نیست.
+۱) فایل‌های Gradle
+
+settings.gradle
+gradle
+
+include 'core', 'android'
+rootProject.name = 'em2-emperor'
+
+build.gradle (ریشه)
+gradle
+
+buildscript {
+    repositories { mavenCentral(); google() }
+    dependencies { classpath 'com.android.tools.build:gradle:8.5.2' }
+}
+allprojects {
+    version = '1.0'
+    repositories { mavenCentral(); google() }
+}
+
+gradle.properties
+text
+
+org.gradle.jvmargs=-Xmx2g
+android.useAndroidX=true
+
+core/build.gradle
+gradle
+
+apply plugin: 'java-library'
+java { toolchain { languageVersion = JavaLanguageVersion.of(17) } }
+dependencies { api 'com.badlogicgames.gdx:gdx:1.12.1' }
+
+android/build.gradle
+gradle
+
+apply plugin: 'com.android.application'
+android {
+    namespace 'ir.em2.emperor'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'ir.em2.emperor'
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildTypes {
+        release { minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro' }
+    }
+}
+dependencies {
+    implementation project(':core')
+    implementation 'com.badlogicgames.gdx:gdx-backend-android:1.12.1'
+    def v = '1.12.1'
+    implementation "com.badlogicgames.gdx:gdx-platform:$v:natives-armeabi-v7a"
+    implementation "com.badlogicgames.gdx:gdx-platform:$v:natives-arm64-v8a"
+    implementation "com.badlogicgames.gdx:gdx-platform:$v:natives-x86"
+    implementation "com.badlogicgames.gdx:gdx-platform:$v:natives-x86_64"
+}
+
+android/proguard-rules.pro
+text
+
+-keep class com.badlogicgames.gdx.** { *; }
+-dontwarn com.badlogicgames.gdx.**
+
+۲) اندروید
+
+android/src/main/AndroidManifest.xml (بدون هیچ مجوزی = آفلاین مطلق)
+xml
+
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:label="امپراطور EM..2"
+        android:icon="@android:drawable/sym_def_app_icon"
+        android:allowBackup="true"
+        android:hardwareAccelerated="true"
+        android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+        <activity
+            android:name=".AndroidLauncher"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="sensorLandscape"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize|screenLayout">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
+
+android/src/main/java/ir/em2/emperor/AndroidLauncher.java
+java
+
+package ir.em2.emperor;
+
+import android.app.ActivityManager;
+import android.os.Bundle;
+import com.badlogic.gdx.backends.android.AndroidApplication;
+import com.badlogic.gdx.backends.android.AndroidApplicationConfiguration;
+
+public class AndroidLauncher extends AndroidApplication {
+    @Override protected void onCreate(Bundle s) {
+        super.onCreate(s);
+        ActivityManager am = (ActivityManager) getSystemService(ACTIVITY_SERVICE);
+        Core.DEVICE_MEM_MB = am.getMemoryClass();          // تشخیص خودکار سخت‌افزار
+        TextService.Holder.impl = new TextServiceImpl(this); // رندر متن فارسی با موتور خود اندروید
+        AndroidApplicationConfiguration c = new AndroidApplicationConfiguration();
+        c.useImmersiveMode = true; c.useAccelerometer = false; c.useCompass = false;
+        c.maxSimultaneousSounds = 4;
+        initialize(new EM2Game(), c);
+    }
+}
+
+android/src/main/java/ir/em2/emperor/TextServiceImpl.java — شکل‌دهی و راست‌چین‌سازی فارسی به‌صورت بومی اندروید (اتصال حروف + bidi + اعداد):
+java
+
+package ir.em2.emperor;
+
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Typeface;
+import android.os.Build;
+import android.text.Layout;
+import android.text.StaticLayout;
+import android.text.TextDirectionHeuristics;
+import android.text.TextPaint;
+import com.badlogic.gdx.graphics.Pixmap;
+import java.nio.ByteBuffer;
+
+public class TextServiceImpl implements TextService {
+    @Override public Pixmap renderText(String text, int sizePx, int argb, boolean bold) {
+        TextPaint tp = new TextPaint(Paint.ANTI_ALIAS_FLAG | Paint.SUBPIXEL_TEXT_FLAG);
+        tp.setTextSize(sizePx);
+        tp.setColor(argb);
+        tp.setTypeface(bold ? Typeface.DEFAULT_BOLD : Typeface.DEFAULT);
+        int width = (int) Math.ceil(Layout.getDesiredWidth(text, tp)) + 10;
+        StaticLayout sl;
+        if (Build.VERSION.SDK_INT >= 23) {
+            sl = StaticLayout.Builder.obtain(text, 0, text.length(), tp, width)
+                    .setAlignment(Layout.Alignment.ALIGN_NORMAL)
+                    .setTextDirection(TextDirectionHeuristics.RTL)
+                    .setMaxLines(3).setLineSpacing(0f, 1.06f).build();
+        } else {
+            sl = new StaticLayout(text, tp, width, Layout.Alignment.ALIGN_NORMAL, 1.06f, 0f, false);
+        }
+        Bitmap bmp = Bitmap.createBitmap(width, Math.max(1, sl.getHeight()), Bitmap.Config.ARGB_8888);
+        Canvas cv = new Canvas(bmp);
+        sl.draw(cv);
+        Pixmap pm = new Pixmap(width, bmp.getHeight(), Pixmap.Format.RGBA8888);
+        ByteBuffer bb = pm.getPixels(); bb.rewind();
+        for (int y = 0; y < bmp.getHeight(); y++)
+            for (int x = 0; x < width; x++) {
+                int p = bmp.getPixel(x, y);
+                int a = (p >>> 24) & 0xff, r = (p >>> 16) & 0xff, g = (p >>> 8) & 0xff, b = p & 0xff;
+                pm.drawPixel(x, y, (r << 24) | (g << 16) | (b << 8) | a);
+            }
+        return pm;
+    }
+}
+
+.github/workflows/build.yml — ساخت خودکار APK بدون نصب هیچ‌چیز روی گوشی/کامپیوتر شما:
+yaml
+
+name: ساخت بازی EM..2 - EMPEROR
+on: [push, workflow_dispatch]
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v3
+        with: { gradle-version: '8.9' }
+      - run: gradle :android:assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: EM2-EMPEROR-APK
+          path: android/build/outputs/apk/debug/app-debug.apk
+
+۳) هستهٔ بازی (core)
+
+core/src/main/java/ir/em2/emperor/TextService.java
+java
+
+package ir.em2.emperor;
+import com.badlogic.gdx.graphics.Pixmap;
+
+public interface TextService {
+    Pixmap renderText(String text, int sizePx, int argb, boolean bold);
+    class Holder { public static TextService impl; }
+}
+
+Core.java
+java
+
+package ir.em2.emperor;
+
+public class Core {
+    public static int DEVICE_MEM_MB = 128;
+    public static final String[] RES_NAMES = {"چوب","سنگ","فلز","قطعه الکترونیکی","غذا","آب","دارو","بانداژ",
+            "باتری","مهمات","نمونه ویروس","سند محرمانه","قطعه فرمول"};
+    public static final int R_WOOD=0,R_STONE=1,R_METAL=2,R_CHIP=3,R_FOOD=4,R_WATER=5,R_MED=6,R_BAND=7,
+            R_BATT=8,R_AMMO=9,R_SAMPLE=10,R_DOC=11,R_FORM=12, RES_N=13;
+    public static final int F_RADIO=0,F_HUNTER=1,F_CAMP=2,F_LAB=3,F_AXE=4,F_SPEAR=5,F_GUN=6,F_FORM=7,F_N=8;
+    public static String fa(String s){
+        StringBuilder b=new StringBuilder();
+        for(char ch: s.toCharArray()){
+            if(ch>='0'&&ch<='9') b.append((char)(0x06F0+(ch-'0'))); else b.append(ch);
+        }
+        return b.toString();
+    }
+    public static String fa(int n){ return fa(String.valueOf(n)); }
+}
+
+Quality.java — سه کیفیت + تشخیص خودکار + ذخیرهٔ انتخاب:
+java
+
+package ir.em2.emperor;
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.Preferences;
+
+public enum Quality {
+    LOW("ضعیف",0,45,8,0,30),
+    MED("متوسط",1024,75,14,1,40),
+    HIGH("قوی",2048,115,22,3,60);
+    public final String label; public final int shadow, view, cap, pointLights, fps;
+    Quality(String l,int sh,int v,int cap,int pl,int fps){label=l;shadow=sh;view=v;this.cap=cap;pointLights=pl;this.fps=fps;}
+    private static Preferences p(){ return Gdx.app.getPreferences("em2_settings"); }
+    public static Quality get(){
+        int i=p().getInteger("quality",-1);
+        if(i>=0) return values()[i];
+        int m=Core.DEVICE_MEM_MB;                       // پیشنهاد خودکار
+        return m<=96?LOW:(m<=192?MED:HIGH);
+    }
+    public static void set(Quality q){ p().putInteger("quality",q.ordinal()).flush(); }
+    public static float volS(){ return p().getFloat("volS",0.8f); }
+    public static float volM(){ return p().getFloat("volM",0.6f); }
+    public static float sens(){ return p().getFloat("sens",1f); }
+    public static void setVolS(float v){ p().putFloat("volS",v).flush(); }
+    public static void setVolM(float v){ p().putFloat("volM",v).flush(); }
+    public static void setSens(float v){ p().putFloat("sens",v).flush(); }
+    public static boolean userChose(){ return p().getInteger("quality",-1)>=0; }
+}
+
+SaveData.java
+java
+
+package ir.em2.emperor;
+
+public class SaveData {
+    public float px,pz,yaw;
+    public float hp,stam,hunger,thirst,battery;
+    public int maxHp,stamMax,xp,level,kills,playTime,storyLevel,ending=-1;
+    public boolean bleeding,flash;
+    public int[] res=new int[Core.RES_N];
+    public boolean[] flags=new boolean[Core.F_N];
+    public int[][] storyProg=new int[0][];
+    public boolean[] sideOn=new boolean[0], sideDone=new boolean[0];
+    public int[] sideProg=new int[0];
+    public int[] builds=new int[0];
+    public long seed;
+    public String crcNote="EMPR2";
+}
+
+SaveSystem.java — ذخیرهٔ اتمی ضدخرابی + پس‌زمینه + هر ۱ ثانیه:
+java
+
+package ir.em2.emperor;
+
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.files.FileHandle;
+import com.badlogic.gdx.utils.Json;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
+public class SaveSystem {
+    public static final SaveSystem I = new SaveSystem();
+    private final ExecutorService ex = Executors.newSingleThreadExecutor();
+    private final Json json = new Json();
+    private final Object lock = new Object();
+    private long lastSave = 0;
+
+    private FileHandle dir(){ FileHandle d=Gdx.files.local("save"); d.mkdirs(); return d; }
+    public boolean hasSave(){ return dir().child("state.json").exists(); }
+
+    public void saveAsync(SaveData d){
+        long now=System.currentTimeMillis();
+        if(now-lastSave<450) return;              // ضداسپم، اما بازهٔ واقعی ≤ ۱ ثانیه
+        lastSave=now;
+        ex.submit(()->write(d));
+    }
+    public void saveNow(SaveData d){ lastSave=System.currentTimeMillis(); ex.submit(()->write(d)); }
+
+    private void write(SaveData d){
+        synchronized(lock){
+            try{
+                String s=json.toJson(d);
+                FileHandle dir=dir(), tmp=dir.child("state.tmp");
+                tmp.writeString(s,false);
+                if(!tmp.readString().equals(s)) return;      // کنترل صحت
+                FileHandle f=dir.child("state.json");
+                if(f.exists()) f.copyTo(dir.child("state.bak"));
+                tmp.moveTo(f);                                // جایگزینی اتمی
+            }catch(Throwable t){ /* فایل پشتیبان دست‌نخورده می‌ماند */ }
+        }
+    }
+    public SaveData load(){
+        String s=null;
+        try{ if(dir().child("state.json").exists()) s=dir().child("state.json").readString(); }catch(Throwable ignored){}
+        if(s==null){ try{ if(dir().child("state.bak").exists()) s=dir().child("state.bak").readString(); }catch(Throwable ignored){} }
+        if(s==null) return null;
+        try{ return json.fromJson(SaveData.class, s); }catch(Throwable t){ return null; }
+    }
+}
+
+TextUI.java — همهٔ متن‌ها فارسی/راست‌چین با کش:
+java
+
+package ir.em2.emperor;
+
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.graphics.Pixmap;
+import com.badlogic.gdx.graphics.Texture;
+import com.badlogic.gdx.graphics.g2d.SpriteBatch;
+import java.util.HashMap;
+
+public class TextUI {
+    private static class E { Texture t; int w,h; }
+    private static final HashMap<String,E> cache=new HashMap<>();
+    private static int px(int size){ return Math.max(8,(int)(size*Gdx.graphics.getDensity())); }
+    private static int argb(Color c){
+        return ((int)(c.a*255)<<24)|((int)(c.r*255)<<16)|((int)(c.g*255)<<8)|(int)(c.b*255);
+    }
+    private static E get(String s,int size,Color c,boolean bold){
+        String key=size+"|"+bold+"|"+c.toIntBits()+"|"+s;
+        E e=cache.get(key);
+        if(e!=null) return e;
+        e=new E();
+        TextService srv=TextService.Holder.impl;
+        if(srv==null){ e.t=null; e.w=s.length()*px(size)/2; e.h=px(size); cache.put(key,e); return e; }
+        Pixmap pm=srv.renderText(s,px(size),argb(c),bold);
+        e.w=pm.getWidth(); e.h=pm.getHeight(); e.t=new Texture(pm); pm.dispose();
+        cache.put(key,e); return e;
+    }
+    public static int wOf(String s,int size,Color c,boolean b){ return get(s,size,c,b).w; }
+    public static int hOf(String s,int size,Color c,boolean b){ return get(s,size,c,b).h; }
+    /** align: 0=چپ 1=وسط 2=راست — y از بالای صفحه */
+    public static void draw(SpriteBatch sb,String s,int size,Color c,float x,float y,int align,boolean bold){
+        E e=get(s,size,c,bold);
+        if(e.t==null) return;
+        float dx = (align==0)? x : (align==1)? x-e.w/2f : x-e.w;
+        sb.draw(e.t, dx, Gdx.graphics.getHeight()-y-e.h);
+    }
+    public static void draw(SpriteBatch sb,String s,int size,Color c,float x,float y,int align){
+        draw(sb,s,size,c,x,y,align,false);
+    }
+    public static void disposeAll(){ for(E e:cache.values()) if(e.t!=null) e.t.dispose(); cache.clear(); }
+}
+
+CharacterRig.java — پیکرهٔ سه‌بعدی متحرک (پا/دست/سر/تنه) برای همهٔ موجودات:
+java
+
+package ir.em2.emperor;
+
+import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.graphics.GL20;
+import com.badlogic.gdx.graphics.VertexAttributes;
+import com.badlogic.gdx.graphics.g3d.Material;
+import com.badlogic.gdx.graphics.g3d.Model;
+import com.badlogic.gdx.graphics.g3d.ModelInstance;
+import com.badlogic.gdx.graphics.g3d.attributes.ColorAttribute;
+import com.badlogic.gdx.graphics.g3d.utils.MeshPartBuilder;
+import com.badlogic.gdx.graphics.g3d.utils.ModelBuilder;
+import com.badlogic.gdx.math.MathUtils;
+import com.badlogic.gdx.math.Matrix4;
+import com.badlogic.gdx.math.Vector3;
+import java.util.HashMap;
+
+public class CharacterRig {
+    public final ModelInstance[] parts=new ModelInstance[7];
+    private static final HashMap<Integer,Model[]> CACHE=new HashMap<>();
+    private static final Vector3 R=new Vector3();
+
+    private static Model boxTop(float w,float h,float d,Color c){
+        ModelBuilder mb=new ModelBuilder(); mb.begin();
+        MeshPartBuilder b=mb.part("p",GL20.GL_TRIANGLES,
+                VertexAttributes.Usage.Position|VertexAttributes.Usage.Normal,
+                new Material(ColorAttribute.createDiffuse(c)));
+        b.box(new Matrix4().translate(0,-h/2f,0), w,h,d);
+        return mb.end();
+    }
+    private static Model[] modelsFor(int rgb){
+        Model[] m=CACHE.get(rgb);
+        if(m!=null) return m;
+        Color body=new Color(rgb), dark=body.cpy().mul(0.55f);
+        Color skin=new Color(0.85f,0.72f,0.62f,1f).lerp(body,0.4f);
+        m=new Model[]{ boxTop(0.72f,0.92f,0.44f,body), boxTop(0.44f,0.44f,0.44f,skin),
+                boxTop(0.17f,0.74f,0.17f,body), boxTop(0.17f,0.74f,0.17f,body),
+                boxTop(0.22f,0.84f,0.22f,dark), boxTop(0.22f,0.84f,0.22f,dark),
+                boxTop(0.52f,0.16f,0.52f,new Color(1f,0.85f,0.2f,1f)) };
+        CACHE.put(rgb,m); return m;
+    }
+    public CharacterRig(int rgb,boolean crown){
+        Model[] m=modelsFor(rgb);
+        for(int i=0;i<6;i++) parts[i]=new ModelInstance(m[i]);
+        parts[6]=crown? new ModelInstance(m[6]) : null;
+    }
+    public void update(Vector3 pos,float yawDeg,float phase,float swing,float s){
+        float y=MathUtils.degreesToRadians*yawDeg;
+        float fx=MathUtils.sin(y), fz=MathUtils.cos(y);
+        R.set(-fz,0,fx);
+        float sw=MathUtils.sin(phase)*swing;
+        set(parts[0],pos.x,1.05f*s,pos.z,yawDeg,0,s);
+        set(parts[1],pos.x,1.72f*s,pos.z,yawDeg,0,s);
+        set(parts[2],pos.x+R.x*0.46f*s,1.52f*s,pos.z+R.z*0.46f*s,yawDeg,sw,s);
+        set(parts[3],pos.x-R.x*0.46f*s,1.52f*s,pos.z-R.z*0.46f*s,yawDeg,-sw,s);
+        set(parts[4],pos.x+R.x*0.2f*s,0.86f*s,pos.z+R.z*0.2f*s,yawDeg,-sw,s);
+        set(parts[5],pos.x-R.x*0.2f*s,0.86f*s,pos.z-R.z*0.2f*s,yawDeg,sw,s);
+        if(parts[6]!=null) set(parts[6],pos.x,1.98f*s,pos.z,yawDeg,0,s);
+    }
+    private static void set(ModelInstance i,float x,float y,float z,float yawDeg,float swing,float s){
+        i.transform.setToTranslation(x,y,z);
+        i.transform.rotate(Vector3.Y,-yawDeg);
+        i.transform.rotate(Vector3.X,swing);
+        i.transform.scale(s,s,s);
+    }
+    public static void disposeCache(){ for(Model[] ms:CACHE.values()) for(Model m:ms) m.dispose(); CACHE.clear(); }
+}
+
+Player.java
+java
+
+package ir.em2.emperor;
+
+import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.math.MathUtils;
+import com.badlogic.gdx.math.Vector3;
+
+public class Player {
+    public final Vector3 pos=new Vector3(0,0,46);
+    public float yaw=0;
+    public float hp=100,maxHp=100,stam=100,stamMax=100,hunger=100,thirst=100,battery=100;
+    public boolean bleeding=false,flashOn=false,dead=false;
+    public int xp=0,level=1,kills=0,playTime=0;
+    public int[] inv=new int[Core.RES_N];
+    public boolean[] flags=new boolean[Core.F_N];
+    public final CharacterRig rig=new CharacterRig(Color.rgb888(0.35f,0.47f,0.62f),false);
+    public float attackCd=0, phase=0, hurtFlash=0;
+
+    public void addRes(int r,int n){ inv[r]+=n; SaveSystem.I.saveAsync(GameScreen.current.collect()); }
+    public boolean hasRes(int[] c){ for(int i=0;i<c.length;i++) if(inv[i]<c[i]) return false; return true; }
+    public void pay(int[] c){ for(int i=0;i<c.length;i++) inv[i]-=c[i]; }
+    public void addXp(int x){
+        xp+=x;
+        int nl=1+xp/100;
+        if(nl>level){ level=nl; maxHp+=10; stamMax+=5; hp=maxHp; }
+    }
+    public void damage(float d){
+        if(dead) return;
+        hp-=d; hurtFlash=0.25f;
+        if(d>=14 && MathUtils.random()<0.35f) bleeding=true;
+        if(hp<=0){ hp=0; dead=true; }
+    }
+    public void update(float dt, float mx, float mz, boolean run, World w){
+        playTime++;
+        boolean moving=(mx!=0||mz!=0);
+        float spd=4.2f;
+        boolean sprint=run&&moving&&stam>1;
+        if(sprint){ spd=7f; stam-=16*dt; } else stam=Math.min(stamMax,stam+11*dt);
+        if(moving){
+            pos.x+=mx*spd*dt; pos.z+=mz*spd*dt;
+            yaw=MathUtils.atan2(mx,mz)*MathUtils.radiansToDegrees;
+            phase+=dt*(sprint?11f:7.5f);
+        } else phase=0;
+        w.collide(pos,0.5f);
+        float f=(sprint?1.6f:1f);
+        hunger=Math.max(0,hunger-0.10f*f*dt);
+        thirst=Math.max(0,thirst-0.13f*f*dt);
+        if(hunger<=0||thirst<=0) hp=Math.max(0,hp-1.6f*dt);
+        if(bleeding) hp=Math.max(0,hp-1.1f*dt);
+        if(hp<=0&&!dead) dead=true;
+        battery=MathUtils.clamp(battery+(flashOn?-1.1f:0.3f)*dt,0,100);
+        if(battery<=0) flashOn=false;
+        attackCd=Math.max(0,attackCd-dt);
+        hurtFlash=Math.max(0,hurtFlash-dt);
+    }
+    public void tryAttack(GameScreen gs){
+        if(attackCd>0||dead) return;
+        attackCd=0.5f;
+        float range=1.8f,dmg=9f,dot=0.5f;
+        if(flags[Core.F_SPEAR]){ range=2.7f; dmg=22f; dot=0.6f; }
+        else if(flags[Core.F_AXE]){ range=2.2f; dmg=16f; dot=0.5f; }
+        if(flags[Core.F_GUN]&&inv[Core.R_AMMO]>0){
+            inv[Core.R_AMMO]--; range=16f; dmg=40f; dot=0.75f;
+            gs.snd.event(SoundSynth.E_HIT,0.7f);
+        } else gs.snd.event(SoundSynth.E_STEP,1.4f);
+        float ry=MathUtils.degreesToRadians*yaw;
+        float fx=MathUtils.sin(ry), fz=MathUtils.cos(ry);
+        for(Enemies.Enemy e: gs.enemies.list){
+            if(e.hp<=0) continue;
+            float dx=e.pos.x-pos.x,dz=e.pos.z-pos.z;
+            float d=(float)Math.sqrt(dx*dx+dz*dz);
+            if(d>range) continue;
+            float dotv=(dx*fx+dz*fz)/(Math.max(0.001f,d));
+            if(dotv<dot) continue;
+            e.hurt(dmg,gs);
+        }
+        SaveSystem.I.saveAsync(gs.collect());
+    }
+    public CharacterRig rig(){ return rig; }
+}
+
+Enemies.java — ۱۰ نوع دشمن با هوش مصنوعی اختصاصی:
+java
+
+package ir.em2.emperor;
+
+import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.math.MathUtils;
+import com.badlogic.gdx.math.Vector3;
+import java.util.ArrayList;
+
+public class Enemies {
+    public enum Type {
+        NORMAL("آلوده معمولی",60,2.2f,8,1.0f,16,0xFF4d6b3a,0,false),
+        FAST("آلوده سریع",45,4.3f,7,0.95f,18,0xFF8a9a6a,0,false),
+        SCREAMER("موجود فریادزن",85,3.1f,10,1.1f,22,0xFFa03a2a,1,false),
+        HUGE("موجود عظیم",260,1.9f,22,1.8f,15,0xFF6f6f6f,0,false),
+        HUNTER("شکارچی تاریکی",320,5.0f,18,1.2f,300,0xFF161620,2,false),
+        POISON("موجود سمی",70,2.6f,9,1.0f,16,0xFF3fae4a,3,false),
+        ARMORED("موجود زره‌دار",210,2.0f,16,1.35f,16,0xFF8d99a6,4,false),
+        SMART("جهش‌یافته هوشمند",120,3.5f,12,1.05f,24,0xFFd8d8e0,5,false),
+        LABBEAST("هیولای آزمایشگاه",800,3.6f,26,2.3f,120,0xFF7a3fae,6,false),
+        EMPEROR("امپراطور",1400,2.7f,30,2.5f,200,0xFFd4af37,7,true);
+        public final String fa; public final float hp,spd,dmg,scale,aggro; public final int color,flag; public final boolean boss;
+        Type(String fa,float hp,float spd,float dmg,float sc,float ag,int col,int fl,boolean boss){
+            this.fa=fa;this.hp=hp;this.spd=spd;this.dmg=dmg;this.scale=sc;this.aggro=ag;this.color=col;this.flag=fl;this.boss=boss;}
+    }
+
+    public static class Enemy {
+        public Type t; public final Vector3 pos=new Vector3(); public float hp,cd=0,phase=0; public boolean alerted=false,summoned=false;
+        public final CharacterRig rig;
+        Enemy(Type t,float x,float z){ this.t=t; hp=t.hp; pos.set(x,0,z); rig=new CharacterRig(t.color,t.boss); }
+        public void hurt(float d,GameScreen gs){
+            if(t.flag==4) d*=0.55f;
+            hp-=d;
+            gs.snd.event(SoundSynth.E_HIT, 0.8f+MathUtils.random(0.3f));
+            if(hp<=0) gs.enemies.kill(this,gs);
+        }
+    }
+
+    public final ArrayList<Enemy> list=new ArrayList<>();
+    public Enemy hunter,boss;
+    float spawnT=3;
+
+    public void alertAll(Vector3 p,float r,GameScreen gs){
+        for(Enemy e:list){ float d=e.pos.dst2(p); if(d<r*r) e.alerted=true; }
+    }
+    public void kill(Enemy e,GameScreen gs){
+        list.remove(e);
+        gs.m.onKill(e.t);
+        gs.player.kills++;
+        gs.player.addXp(e.t.boss?120:12);
+        if(MathUtils.random()<0.3f) gs.player.inv[MathUtils.random(Core.R_METAL)]++;
+        if(MathUtils.random()<0.25f) gs.player.inv[Core.R_FOOD]++;
+        if((e.t==Type.LABBEAST||e.t==Type.POISON)&&MathUtils.random()<0.5f) gs.player.inv[Core.R_SAMPLE]++;
+        gs.snd.event(SoundSynth.E_SHRIEK, e.t.boss?0.5f:1.2f);
+        if(e==hunter){ hunter=null; gs.m.flags[Core.F_HUNTER]=true; }
+        if(e==boss){ boss=null; gs.m.onBossDead(); }
+        SaveSystem.I.saveAsync(gs.collect());
+    }
+    public void spawn(Type t,float x,float z){
+        Enemy e=new Enemy(t,x,z); list.add(e);
+        if(t==Type.HUNTER) hunter=e;
+        if(t==Type.EMPEROR) boss=e;
+    }
+    public void spawnAround(GameScreen gs,Type[] pool,int n){
+        for(int i=0;i<n;i++){
+            Type t=pool[MathUtils.random(pool.length-1)];
+            float a=MathUtils.random(6.28f),d=22+MathUtils.random(18);
+            float x=gs.player.pos.x+MathUtils.cos(a)*d, z=gs.player.pos.z+MathUtils.sin(a)*d;
+            if(Math.abs(x)<128&&Math.abs(z)<128) spawn(t,x,z);
+        }
+    }
+    private static final Type[] CITY={Type.NORMAL,Type.NORMAL,Type.FAST};
+    private static final Type[] RES={Type.NORMAL,Type.FAST};
+    private static final Type[] IND={Type.NORMAL,Type.POISON,Type.ARMORED};
+    private static final Type[] HOSP={Type.FAST,Type.SCREAMER,Type.NORMAL};
+    private static final Type[] MTN={Type.HUGE,Type.NORMAL};
+    private static final Type[] VILL={Type.FAST,Type.SCREAMER};
+    private static final Type[] MIL={Type.ARMORED,Type.SMART,Type.NORMAL};
+    private static final Type[] LAB={Type.POISON,Type.SMART,Type.NORMAL};
+    private static final Type[] TUN={Type.SCREAMER,Type.POISON};
+    private static final Type[] CMD={Type.SMART,Type.HUGE,Type.ARMORED};
+
+    public void update(float dt,GameScreen gs){
+        boolean night=gs.weather.night();
+        int cap=gs.q.cap+(night?gs.q.cap/2:0);
+        spawnT-=dt;
+        if(spawnT<=0){
+            spawnT=8f;
+            int normalCount=0; for(Enemy e:list) if(!e.t.boss&&e.t!=Type.HUNTER) normalCount++;
+            if(normalCount<cap){
+                Type[] pool;
+                switch(gs.world.districtAt(gs.player.pos.x,gs.player.pos.z)){
+                    case World.D_IND: pool=IND; break;  case World.D_HOSP: pool=HOSP; break;
+                    case World.D_MTN: pool=MTN; break;  case World.D_VILL: pool=VILL; break;
+                    case World.D_MIL: pool=MIL; break;  case World.D_LAB: pool=LAB; break;
+                    case World.D_TUN: pool=TUN; break;  case World.D_CMD: pool=CMD; break;
+                    case World.D_RES: pool=RES; break;  default: pool=CITY;
+                }
+                spawnAround(gs,pool,1+MathUtils.random(1));
+            }
+        }
+        // شکارچی تاریکی (مرحلهٔ ۹ به بعد)
+        if(gs.m.story>=8 && !gs.m.flags[Core.F_HUNTER] && hunter==null && MathUtils.random()<dt*0.08f){
+            float a=MathUtils.random(6.28f);
+            spawn(Type.HUNTER, gs.player.pos.x+MathUtils.cos(a)*55, gs.player.pos.z+MathUtils.sin(a)*55);
+            gs.hud.toast("چیزی در تاریکی تو را می‌بیند...");
+        }
+        if(gs.m.story==16 && boss==null && !gs.m.flags[Core.F_LAB]
+                && gs.world.districtAt(gs.player.pos.x,gs.player.pos.z)==World.D_LAB){
+            gs.m.flags[Core.F_LAB]=true;
+            spawn(Type.LABBEAST, gs.player.pos.x+6, gs.player.pos.z+6);
+        }
+        if(gs.m.story==19 && boss==null && gs.m.flags[Core.F_FORM]
+                && gs.world.districtAt(gs.player.pos.x,gs.player.pos.z)==World.D_CMD){
+            spawn(Type.EMPEROR, gs.player.pos.x+8, gs.player.pos.z+8);
+        }
+        Vector3 pp=gs.player.pos;
+        for(int i=list.size()-1;i>=0;i--){
+            Enemy e=list.get(i);
+            float dx=pp.x-e.pos.x, dz=pp.z-e.pos.z;
+            float d=(float)Math.sqrt(dx*dx+dz*dz);
+            float aggro=e.t.aggro*(night?1.5f:1f);
+            if(d<aggro) e.alerted=true;
+            e.cd-=dt; e.phase+=dt*6f;
+            if(e.alerted&&d>0.01f){
+                float mx=dx/d, mz=dz/d;
+                if(e.t.flag==5&&d<6f){ float px=-mz,pz=mx; float s=MathUtils.sin(e.phase*0.35f)*0.7f; mx+=px*s; mz+=pz*s; }
+                float sp=e.t.spd*(night?1.15f:1f)*(e.t.flag==2?1f:1f);
+                e.pos.x+=mx*sp*dt; e.pos.z+=mz*sp*dt;
+                gs.world.collide(e.pos,0.45f*e.t.scale);
+                if(d<1.3f+0.5f*e.t.scale&&e.cd<=0){
+                    e.cd=1.2f;
+                    gs.player.damage(e.t.dmg*(night?1.2f:1f));
+                    if(e.t.flag==3) gs.player.bleeding=true;
+                    gs.snd.event(SoundSynth.E_HURT,0.9f);
+                    if(e.t.boss&&!e.summoned&&e.hp<e.t.hp*0.5f){
+                        e.summoned=true;
+                        spawn(Type.FAST,e.pos.x+3,e.pos.z); spawn(Type.FAST,e.pos.x-3,e.pos.z);
+                        gs.hud.toast("امپراطور نیروهایش را احضار کرد!");
+                    }
+                }
+            }
+            e.rig.update(e.pos, MathUtils.atan2(dx,dz)*MathUtils.radiansToDegrees, e.phase, 0.8f, e.t.scale);
+        }
+        // جداسازی دشمن‌ها
+        for(int i=0;i<list.size();i++) for(int j=i+1;j<list.size();j++){
+            Enemy a=list.get(i),b=list.get(j);
+            float dx=b.pos.x-a.pos.x,dz=b.pos.z-a.pos.z;
+            float d2=dx*dx+dz*dz;
+            if(d2<1f&&d2>0.0001f){
+                float d=(float)Math.sqrt(d2),push=(1f-d)*0.5f;
+                a.pos.x-=dx/d*push; a.pos.z-=dz/d*push;
+                b.pos.x+=dx/d*push; b.pos.z+=dz/d*push;
+            }
+        }
+    }
+}
+
+World.java — نقشهٔ JAM WORLD (الهام از جغرافیای جم؛ چیدمان تقریبی — مکان‌های ساختگی به‌عنوان مکان واقعی معرفی نمی‌شوند):
+java
+
+package ir.em2.emperor;
+
+import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.graphics.g3d.Model;
+import com.badlogic.gdx.graphics.g3d.ModelInstance;
+import com.badlogic.gdx.graphics.g3d.attributes.ColorAttribute;
+import com.badlogic.gdx.math.MathUtils;
+import com.badlogic.gdx.math.Vector3;
+import com.badlogic.gdx.utils.Array;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Random;
+
+public class World {
+    public static class Wall { public float x1,z1,x2,z2,h; Wall(float a,float b,float c,float d,float h){x1=a;z1=b;x2=c;z2=d;this.h=h;} }
+    public static class Node { public int type,x,z,id; public boolean active=true; public float respawn=0;
+        Node(int t,int x,int z,int id){this.type=t;this.x=x;this.z=z;this.id=id;} }
+    public static class Build { public int type,x,z,level=1; Build(int t,int x,int z){this.type=t;this.x=x;this.z=z;} }
+
+    public static final int T_TREE=0,T_ROCK=1,T_SCRAP=2,T_BARREL=3,T_CRATE=4,T_LOOT=5,T_RADIO=6,T_GEN=7,
+            T_DOC=8,T_SAMPLE=9,T_FORM=10,T_NPC=11;
+    public static final String[] NODE_NAMES={"درخت","سنگ","تیلهٔ فلزی","بشکه","جعبهٔ آذوقه","صندوق غارت","رادیو","ژنراتور",
+            "سند محرمانه","نمونهٔ ویروس","قطعهٔ فرمول","بازمانده"};
+    public static final int B_WALL=0,B_FIRE=1,B_BENCH=2,B_STORE=3,B_BED=4;
+    public static final String[] BUILD_NAMES={"دیوار دفاعی","آتش","میز کار","انبار","تخت خواب"};
+    public static final int D_CITY=0,D_RES=1,D_IND=2,D_HOSP=3,D_GAS=4,D_MTN=5,D_VILL=6,D_MIL=7,D_LAB=8,D_TUN=9,D_CMD=10;
+    public static final String[] D_NAMES={"مرکز شهر جم","محلهٔ مسکونی","منطقهٔ صنعتی","بیمارستان","پمپ‌بنزین",
+            "کوهستان","روستا","پایگاه نظامی","آزمایشگاه مخفی","تونل زیرزمینی","مرکز فرماندهی"};
+    public static final float SHX=0, SHZ=58;
+
+    public final long seed;
+    public final ArrayList<Wall> walls=new ArrayList<>();
+    public final ArrayList<Node> nodes=new ArrayList<>();
+    public final ArrayList<Build> built=new ArrayList<>();
+    private static final float[] DX={0,0,-52,-52,28,78,8,72,-92,-24,105};
+    private static final float[] DZ={0,52,-40,8,-22,42,-78,-52,-84,92,-2};
+    private static final float[] DR={34,28,30,15,10,40,20,24,18,16,22};
+    private final Random rnd;
+    private final HashMap<Integer,Model> boxCache=new HashMap<>();
+    private final HashMap<Integer,Model> emitCache=new HashMap<>();
+
+    public World(long seed){ this.seed=seed; rnd=new Random(seed); generate(); }
+
+    private Model box(int rgba){
+        Model m=boxCache.get(rgba);
+        if(m==null){
+            com.badlogic.gdx.graphics.g3d.utils.ModelBuilder mb=new com.badlogic.gdx.graphics.g3d.utils.ModelBuilder();
+            mb.begin();
+            mb.part("b",com.badlogic.gdx.graphics.GL20.GL_TRIANGLES,
+                    com.badlogic.gdx.graphics.VertexAttributes.Usage.Position|com.badlogic.gdx.graphics.VertexAttributes.Usage.Normal,
+                    new com.badlogic.gdx.graphics.g3d.Material(ColorAttribute.createDiffuse(new Color(rgba))));
+            m=mb.end(); boxCache.put(rgba,m);
+        }
+        return m;
+    }
+    private Model emit(int rgba){
+        Model m=emitCache.get(rgba);
+        if(m==null){
+            com.badlogic.gdx.graphics.g3d.utils.ModelBuilder mb=new com.badlogic.gdx.graphics.g3d.utils.ModelBuilder();
+            mb.begin();
+            com.badlogic.gdx.graphics.g3d.Material mat=new com.badlogic.gdx.graphics.g3d.Material(
+                    ColorAttribute.createDiffuse(new Color(rgba)),
+                    ColorAttribute.createEmissive(new Color(rgba).mul(0.8f)));
+            mb.part("b",com.badlogic.gdx.graphics.GL20.GL_TRIANGLES,
+                    com.badlogic.gdx.graphics.VertexAttributes.Usage.Position|com.badlogic.gdx.graphics.VertexAttributes.Usage.Normal,mat);
+            m=mb.end(); emitCache.put(rgba,m);
+        }
+        return m;
+    }
+    private ModelInstance inst(int rgba,float x,float y,float z,float w,float h,float d){
+        ModelInstance i=new ModelInstance(box(rgba));
+        i.transform.setToTranslation(x,y,z); i.transform.scale(w,h,d); return i;
+    }
+
+    private void addWallSeg(float x1,float z1,float x2,float z2,float h){ walls.add(new Wall(x1,z1,x2,z2,h)); }
+    public void addBuilding(float cx,float cz,float w,float d,float h,int door,int rgba,int loot){
+        float x1=cx-w/2,x2=cx+w/2,z1=cz-d/2,z2=cz+d/2,t=0.35f,g=0.9f;
+        if(door==0){ addWallSeg(x1,z1,cx-g,z2,h); addWallSeg(cx+g,z1,x2,z2,h); } else addWallSeg(x1,z1,x2,z2,h);
+        if(door==1){ addWallSeg(x1,z1,cx-g,z1+t,h); addWallSeg(cx+g,z1,x2,z1+t,h); } else addWallSeg(x1,z1,x2,z1+t,h);
+        if(door==2){ addWallSeg(x1,z1,x1+t,cz-g,h); addWallSeg(x1,cz+g,x1+t,z2,h); } else addWallSeg(x1,z1,x1+t,z2,h);
+        if(door==3){ addWallSeg(x2-t,z1,x2,cz-g,h); addWallSeg(x2-t,cz+g,x2,z2,h); } else addWallSeg(x2-t,z1,x2,z2,h);
+        for(int i=0;i<loot;i++)
+            nodes.add(new Node(rnd.nextBoolean()?T_LOOT:T_CRATE,
+                    (int)(cx+rnd.nextGaussian()*w/6),(int)(cz+rnd.nextGaussian()*d/6),0));
+    }
+    private void groundPatch(Array<ModelInstance> out,int d,int rgba){
+        out.add(inst(rgba,DX[d],0.05f,DZ[d],DR[d]*2,0.1f,DR[d]*2));
+    }
+    private boolean insideBuilding(float x,float z){
+        for(Wall w:walls) if(x>w.x1-1&&x<w.x2+1&&z>w.z1-1&&z<w.z2+1) return true;
+        return false;
+    }
+    private void node(int t,float x,float z){ nodes.add(new Node(t,(int)x,(int)z,nodes.size())); }
+
+    private void generate(){
+        int[] districtCol={0xFF2b2b30,0xFF34342e,0xFF3a2f24,0xFF3d4148,0xFF26262a,0xFF24301f,0xFF33291d,0xFF2e3226,0xFF14141a,0xFF0d0d10,0xFF1e2430};
+        // ساختمان‌ها
+        for(int i=0;i<18;i++) addBuilding(rndBetween(-28,28),rndBetween(-28,28),7,6,3.2f,rnd.nextInt(4),0xFF4a4a52,1);
+        for(int i=0;i<26;i++) addBuilding(rndBetween(-22,22),rndBetween(30,74),7,6,3.2f,rnd.nextInt(4),0xFF55503f,1);
+        for(int i=0;i<8;i++)  addBuilding(rndBetween(-66,-38),rndBetween(-56,-24),13,9,4.6f,rnd.nextInt(4),0xFF5a4634,1);
+        addBuilding(-52,8,17,13,4.0f,1,0xFF5e6e78,4);
+        addBuilding(-46,20,7,6,3.2f,3,0xFF55503f,1);
+        addBuilding(28,-22,9,7,3.6f,1,0xFF444a52,2);
+        for(int i=0;i<10;i++) addBuilding(rndBetween(-6,22),rndBetween(-88,-68),6,5,3.0f,rnd.nextInt(4),0xFF54492f,1);
+        for(int i=0;i<6;i++)  addBuilding(rndBetween(60,84),rndBetween(-62,-42),10,7,3.8f,rnd.nextInt(4),0xFF4c5644,2);
+        addBuilding(-92,-84,11,8,3.8f,1,0xFF20242e,2);
+        addBuilding(-80,-92,9,7,3.4f,0,0xFF20242e,1);
+        for(int i=0;i<3;i++)  addBuilding(95+i*10,-2,12,9,4.2f,1,0xFF2e3648,1);
+        addBuilding(0,58,11,8,3.4f,1,0xFF4f4a3e,1);   // پناهگاه (خانهٔ متروکه)
+        // تونل: دیوارهای طولانی
+        addWallSeg(-34,84,-34,100,4f); addWallSeg(-14,84,-14,100,4f);
+        addWallSeg(-34,84,-20,84,4f);  addWallSeg(-14,100,0,100,4f);
+        // کوه‌ها و مرز دنیا
+        for(int i=0;i<7;i++){ float x=62+rnd.nextFloat()*32,z=26+rnd.nextFloat()*34,h=8+rnd.nextFloat()*8;
+            addWallSeg(x-6,z-6,x+6,z+6,h); }
+        addWallSeg(-130,128,130,130,10); addWallSeg(-130,-130,130,-128,10);
+        addWallSeg(-130,-130,-128,130,10); addWallSeg(128,-130,130,130,10);
+        // منابع طبیعی
+        for(int i=0;i<90;i++){ float x=DX[D_MTN]+rndBetween(-36,36), z=DZ[D_MTN]+rndBetween(-36,36);
+            if(!insideBuilding(x,z)) node(T_TREE,x,z); }
+        for(int i=0;i<30;i++){ float x=rndBetween(-120,120),z=rndBetween(-120,120);
+            if(!insideBuilding(x,z)) node(T_TREE,x,z); }
+        for(int i=0;i<50;i++){ float x=DX[D_MTN]+rndBetween(-38,38), z=DZ[D_MTN]+rndBetween(-38,38);
+            if(!insideBuilding(x,z)) node(T_ROCK,x,z); }
+        for(int i=0;i<20;i++){ float x=rndBetween(-110,110),z=rndBetween(-110,110);
+            if(!insideBuilding(x,z)) node(T_ROCK,x,z); }
+        for(int i=0;i<45;i++){ float x=DX[D_IND]+rndBetween(-26,26), z=DZ[D_IND]+rndBetween(-26,26);
+            if(!insideBuilding(x,z)) node(T_SCRAP,x,z); }
+        for(int i=0;i<10;i++) node(T_BARREL,DX[D_GAS]+rndBetween(-6,6),DZ[D_GAS]+rndBetween(-6,6));
+        for(int i=0;i<6;i++)  node(T_BARREL,DX[D_MIL]+rndBetween(-16,16),DZ[D_MIL]+rndBetween(-16,16));
+        // اشیای داستانی
+        node(T_RADIO,6,50); node(T_RADIO,74,-50);
+        node(T_GEN,-52,-40);
+        for(int i=0;i<1;i++) node(T_DOC,-52+rndBetween(-6,6),8+rndBetween(-5,5));
+        for(int i=0;i<2;i++) node(T_DOC,72+rndBetween(-14,14),-52+rndBetween(-10,10));
+        for(int i=0;i<3;i++) node(T_DOC,-92+rndBetween(-8,8),-84+rndBetween(-6,6));
+        for(int i=0;i<3;i++) node(T_DOC,-24+rndBetween(-8,8),92+rndBetween(-7,7));
+        for(int i=0;i<5;i++) node(T_DOC,105+rndBetween(-10,10),-2+rndBetween(-8,8));
+        for(int i=0;i<4;i++) node(T_SAMPLE,-92+rndBetween(-8,8),-84+rndBetween(-6,6));
+        for(int i=0;i<4;i++) node(T_SAMPLE,105+rndBetween(-10,10),-2+rndBetween(-8,8));
+        for(int i=0;i<2;i++) node(T_SAMPLE,-24+rndBetween(-8,8),92+rndBetween(-7,7));
+        for(int i=0;i<2;i++) node(T_FORM,-92+rndBetween(-8,8),-84+rndBetween(-6,6));
+        for(int i=0;i<3;i++) node(T_FORM,105+rndBetween(-10,10),-2+rndBetween(-8,8));
+        for(int i=0;i<1;i++) node(T_FORM,-24+rndBetween(-8,8),92+rndBetween(-7,7));
+        // بازماندگان
+        for(int i=0;i<4;i++) node(T_NPC,rndBetween(-4,20),rndBetween(-84,-72));
+        for(int i=0;i<2;i++) node(T_NPC,rndBetween(-16,16),rndBetween(34,70));
+        node(T_NPC,30,-24); node(T_NPC,4,4);
+    }
+    private float rndBetween(float a,float b){ return a+rnd.nextFloat()*(b-a); }
+
+    public int districtAt(float x,float z){
+        int best=D_CITY; float bd=1e9f;
+        for(int i=0;i<D_NAMES.length;i++){
+            float d=(x-DX[i])*(x-DX[i])+(z-DZ[i])*(z-DZ[i]);
+            if(d<bd){bd=d;best=i;}
+        }
+        return best;
+    }
+    public void collide(Vector3 p,float r){
+        for(Wall w:walls){
+            if(p.x>w.x1-r&&p.x<w.x2+r&&p.z>w.z1-r&&p.z<w.z2+r){
+                float dl=p.x-(w.x1-r),dr=(w.x2+r)-p.x,dt=p.z-(w.z1-r),db=(w.z2+r)-p.z;
+                float m=Math.min(Math.min(dl,dr),Math.min(dt,db));
+                if(m==dl)p.x=w.x1-r; else if(m==dr)p.x=w.x2+r; else if(m==dt)p.z=w.z1-r; else p.z=w.z2+r;
+            }
+        }
+        p.x=MathUtils.clamp(p.x,-127,127); p.z=MathUtils.clamp(p.z,-127,127);
+    }
+    public boolean pointInSolid(float x,float y,float z){
+        for(Wall w:walls) if(x>w.x1&&x<w.x2&&z>w.z1&&z<w.z2&&y<w.h) return true;
+        return false;
+    }
+    public int builtCount(int type){ int n=0; for(Build b:built) if(b.type==type)n++; return n; }
+    public boolean canPlace(int type,float x,float z){
+        if(pointInSolid(x,1.5f,z)) return false;
+        float dShelter=(float)Math.sqrt((x-SHX)*(x-SHX)+(z-SHZ)*(z-SHZ));
+        if((type==B_WALL||type==B_BENCH||type==B_STORE)&&dShelter>14) return false;
+        for(Build b:built){ float d=(float)Math.sqrt((x-b.x)*(x-b.x)+(z-b.z)*(z-b.z)); if(d<1.6f) return false; }
+        return true;
+    }
+    public boolean addBuild(int type,float x,float z){
+        if(!canPlace(type,x,z)) return false;
+        built.add(new Build(type,(int)x,(int)z)); return true;
+    }
+    public Node nearestNode(float x,float z,float maxD){
+        Node best=null; float bd=maxD*maxD;
+        for(Node n:nodes){
+            if(!n.active) continue;
+            float d=(x-n.x)*(x-n.x)+(z-n.z)*(z-n.z);
+            if(d<bd){bd=d;best=n;}
+        }
+        return best;
+    }
+    public Build nearestBed(float x,float z){
+        for(Build b:built) if(b.type==B_BED){ float d=(x-b.x)*(x-b.x)+(z-b.z)*(z-b.z); if(d<9) return b; }
+        return null;
+    }
+    public void update(float dt,GameScreen gs){
+        for(Node n:nodes){
+            if(!n.active&&n.respawn>0){ n.respawn-=dt; if(n.respawn<=0) n.active=true; }
+        }
+        if(builtCount(B_STORE)>0){ // انبار: جمع‌آوری خودکار
+            for(Node n:nodes){
+                if(!n.active) continue;
+                float d=(gs.player.pos.x-n.x)*(gs.player.pos.x-n.x)+(gs.player.pos.z-n.z)*(gs.player.pos.z-n.z);
+                if(d<9&&(n.type==T_SCRAP||n.type==T_ROCK||n.type==T_BARREL)){ gs.interactNode(n); break; }
+            }
+        }
+    }
+
+    public void buildStatics(Array<ModelInstance> out){
+        out.clear();
+        int[] districtCol={0xFF2b2b30,0xFF34342e,0xFF3a2f24,0xFF3d4148,0xFF26262a,0xFF24301f,0xFF33291d,0xFF2e3226,0xFF14141a,0xFF0d0d10,0xFF1e2430};
+        for(int i=0;i<D_NAMES.length;i++) groundPatch(out,i,districtCol[i]);
+        for(Wall w:walls) out.add(inst(0xFF3a3a42,(w.x1+w.x2)/2,w.h/2,(w.z1+w.z2)/2,
+                Math.max(0.35f,w.x2-w.x1),w.h,Math.max(0.35f,w.z2-w.z1)));
+        for(Build b:built){
+            int c=b.type==B_WALL?0xFF62626e:b.type==B_FIRE?0xFF7a2a18:b.type==B_BENCH?0xFF6b4a2a:b.type==B_STORE?0xFF5d4426:0xFF31406b;
+            float w=b.type==B_WALL?3:b.type==B_FIRE?0.9f:b.type==B_BENCH?2:b.type==B_STORE?2.2f:2;
+            float h=b.type==B_WALL?2.4f:b.type==B_FIRE?0.5f:b.type==B_BENCH?1:b.type==B_STORE?1.6f:0.5f;
+            float d=b.type==B_WALL?0.35f:b.type==B_FIRE?0.9f:b.type==B_BENCH?1:b.type==B_STORE?1.4f:1;
+            out.add(inst(c,b.x,h/2,b.z,w,h,d));
+        }
+        for(Node n:nodes){
+            if(!n.active) continue;
+            float x=n.x,z=n.z;
+            switch(n.type){
+                case T_TREE:
+                    out.add(inst(0xFF4a3620,x,1.5f,z,0.4f,3f,0.4f));
+                    out.add(inst(0xFF1e3a1e,x,3.9f,z,2.2f,2.6f,2.2f)); break;
+                case T_ROCK:  out.add(inst(0xFF5a5a60,x,0.45f,z,1.3f,0.9f,1.3f)); break;
+                case T_SCRAP: out.add(inst(0xFF7a4a2a,x,0.3f,z,1.5f,0.6f,1.5f)); break;
+                case T_BARREL:out.add(inst(0xFF2a4a7a,x,0.55f,z,0.7f,1.1f,0.7f)); break;
+                case T_CRATE: out.add(inst(0xFF7a6a44,x,0.4f,z,1f,0.8f,1f)); break;
+                case T_LOOT:  out.add(inst(0xFF3a3a3e,x,0.35f,z,0.9f,0.7f,0.9f)); break;
+                case T_RADIO:
+                    out.add(inst(0xFF44444a,x,0.4f,z,0.6f,0.8f,0.4f));
+                    out.add(inst(0xFF66666e,x,1.2f,z,0.06f,1.2f,0.06f)); break;
+                case T_GEN:   out.add(inst(0xFF50585e,x,0.6f,z,1.6f,1.2f,1f)); break;
+                case T_DOC: { ModelInstance mi=new ModelInstance(emit(0xFF39c8e8));
+                    mi.transform.setToTranslation(x,0.4f,z); mi.transform.scale(0.5f,0.08f,0.7f); out.add(mi); break; }
+                case T_SAMPLE:{ ModelInstance mi=new ModelInstance(emit(0xFF39e86a));
+                    mi.transform.setToTranslation(x,0.5f,z); mi.transform.scale(0.3f,0.6f,0.3f); out.add(mi); break; }
+                case T_FORM: { ModelInstance mi=new ModelInstance(emit(0xFFe8c839));
+                    mi.transform.setToTranslation(x,0.5f,z); mi.transform.scale(0.4f,0.5f,0.4f); out.add(mi); break; }
+                case T_NPC: {
+                    CharacterRig r=new CharacterRig(Color.rgb888(0.7f,0.65f,0.5f),false);
+                    r.update(new Vector3(x,0,z),180,0,0,1f);
+                    for(ModelInstance p:r.parts) out.add(p);
+                    break; }
+            }
+        }
+    }
+    public void dispose(){ for(Model m:boxCache.values()) m.dispose(); for(Model m:emitCache.values()) m.dispose(); boxCache.clear(); emitCache.clear(); }
+}
+
+Missions.java — ۲۰ مرحلهٔ داستانی + ۲۵ مأموریت جانبی (فارسی):
+java
+
+package ir.em2.emperor;
+
+import com.badlogic.gdx.math.MathUtils;
+
+public class Missions {
+    public static class Obj {
+        public int t,a,b;
+        public Obj(int t,int a,int b){this.t=t;this.a=a;this.b=b;}
+    }
+    // t: 0=جمع‌آوری 1=کشتن 2=کشتن نوع خاص 3=رسیدن به منطقه 4=ساخت 5=نجات 6=بقا 7=تعامل با شیء
+    public static class LevelDef {
+        public String title,brief; public String[] intro,outro; public Obj[] objs; public int res,nRes,xp;
+        LevelDef(String t,String b,String[] i,String[] o,Obj[] objs,int res,int n,int xp){
+            this.title=t;this.brief=b;this.intro=i;this.outro=o;this.objs=objs;this.res=res;this.nRes=n;this.xp=xp;}
+    }
+    public static class SideDef {
+        public String title,brief; public Obj[] objs; public int res,nRes,xp;
+        SideDef(String t,String b,Obj[] o,int r,int n,int x){title=t;brief=b;objs=o;res=r;nRes=n;xp=x;}
+    }
+
+    static Obj C(int res,int n){return new Obj(0,res,n);}
+    static Obj K(int n){return new Obj(1,n,0);}
+    static Obj KT(Enemies.Type t,int n){return new Obj(2,t.ordinal(),n);}
+    static Obj GO(int d){return new Obj(3,d,0);}
+    static Obj B(int type,int n){return new Obj(4,type,n);}
+    static Obj R(int n){return new Obj(5,n,0);}
+    static Obj S(int sec){return new Obj(6,sec,0);}
+    static Obj U(int nodeType,int n){return new Obj(7,nodeType,n);}
+
+    public static final LevelDef[] LEVELS={
+        new LevelDef("آخرین روز","روز عادی در جم؛ اما انفجاری در منطقهٔ صنعتی همه‌چیز را تغییر می‌دهد.",
+            new String[]{"«جم، سال ۱۴۲۱ شمسی... سال ۲۰۴۲ میلادی.»","«یک صدای غرش از سمت منطقهٔ صنعتی آمد...»"},
+            new String[]{"«این تنها یک حادثه نبود.»"},
+            new Obj[]{GO(World.D_GAS),C(Core.R_FOOD,2),S(90)},Core.R_FOOD,2,60),
+        new LevelDef("شروع کابوس","خیابان‌های آلوده پر از موجوداتی است که روزی همسایهٔ تو بودند.",
+            new String[]{"«آن‌ها دیگر انسان نیستند...»"},
+            new String[]{"«باید زنده بمانم.»"},
+            new Obj[]{K(5),GO(World.D_RES)},Core.R_BAND,2,80),
+        new LevelDef("شب بدون پایان","برق شهر قطع شده و تاریکی، پوششی برای موجودات شب است.",
+            new String[]{"«تا سپیده‌دم دوام بیاور...»"},
+            new String[]{"«شب تمام شد؛ اما کابوس نه.»"},
+            new Obj[]{S(180),K(8)},Core.R_MED,1,100),
+        new LevelDef("پناهگاه آخر","خانهٔ متروکه را به اولین پایگاه خود تبدیل کن.",
+            new String[]{"«اینجا می‌توانم امن باشم... شاید.»"},
+            new String[]{"«پایگاه برپا شد. حالا نوبت بقا است.»"},
+            new Obj[]{GO(World.D_RES),B(World.B_FIRE,1),B(World.B_WALL,2)},Core.R_WOOD,6,120),
+        new LevelDef("بیمارستان خاموش","دارو پیدا کن و اولین سند مربوط به آلودگی را بیاب.",
+            new String[]{"«سکوت بیمارستان از هر فریادی ترسناک‌تر است.»"},
+            new String[]{"«EMPR...؟ بخشی از نام سند پاک شده بود.»"},
+            new Obj[]{GO(World.D_HOSP),C(Core.R_MED,3),C(Core.R_DOC,1)},Core.R_MED,2,140),
+        new LevelDef("صدای رادیو","پیامی مرموز از رادیو شنیده می‌شود؛ یک بازمانده پیدا کن.",
+            new String[]{"«...اگر کسی این پیام را می‌شنود... ما زنده‌ایم...»"},
+            new String[]{"«او زنده بود. اما چیزی به او اشاره کرد: پروژه.»"},
+            new Obj[]{U(World.T_RADIO,1),R(1)},Core.R_FOOD,3,140),
+        new LevelDef("روستای مردگان","خانواده‌ای در روستا گرفتار شده‌اند؛ نجاتشان بده.",
+            new String[]{"«صدای گریهٔ کودکی از میان خرابه‌ها می‌آمد...»"},
+            new String[]{"«آن‌ها از «مردی با تاج» گفتند.»"},
+            new Obj[]{GO(World.D_VILL),R(2)},Core.R_WATER,4,160),
+        new LevelDef("منطقهٔ صنعتی","قطعات، سوخت و تجهیزات برای پایگاه جمع کن.",
+            new String[]{"«اینجا جایی است که همه‌چیز شروع شد.»"},
+            new String[]{"«مُهر آزمایشگاه شمارهٔ ۷ روی دیوار بود.»"},
+            new Obj[]{GO(World.D_IND),C(Core.R_METAL,10),C(Core.R_CHIP,4)},Core.R_METAL,5,180),
+        new LevelDef("شکارچی تاریکی","موجودی هوشمند تو را تعقیب می‌کند. این بار، شکارچی شکار می‌شود.",
+            new String[]{"«هر شب، فاصله‌اش کمتر می‌شد...»"},
+            new String[]{"«او مرد؛ اما ردّش به پایگاه نظامی می‌رسید.»"},
+            new Obj[]{KT(Enemies.Type.HUNTER,1)},Core.R_MED,2,220),
+        new LevelDef("پایگاه نظامی","اسناد محرمانه و تجهیزات نظامی را به دست بیاور.",
+            new String[]{"«سلاح‌ها اینجا بودند... و حقیقت هم.»"},
+            new String[]{"«پروژهٔ EMPEROR؛ ویروسش یک نام داشت: EMR...»"},
+            new Obj[]{GO(World.D_MIL),C(Core.R_AMMO,6),C(Core.R_DOC,2)},Core.R_AMMO,6,260),
+        new LevelDef("آخرین گروه","گروهی از بازماندگان را نجات بده و از پایگاه‌شان دفاع کن.",
+            new String[]{"«به ما پناه بده، ما کار بلدیم!»"},
+            new String[]{"«آن‌ها رفتند؛ اما امیدشان ماند.»"},
+            new Obj[]{R(1),S(150)},Core.R_FOOD,5,260),
+        new LevelDef("آزمایشگاه شمارهٔ ۷","مرکز مخفی زیرزمینی تحقیقات را کشف کن.",
+            new String[]{"«درِ فلزی با نگارهٔ یک تاج باز شد...»"},
+            new String[]{"«سالونه‌ها پر از نمونه‌هایی بود که روزی انسان بودند.»"},
+            new Obj[]{GO(World.D_LAB),C(Core.R_SAMPLE,3)},Core.R_CHIP,4,300),
+        new LevelDef("خالق ناشناس","فایل صوتی دانشمند اصلی پروژه را پیدا کن.",
+            new String[]{"«من با دستان خودم خدایی ساختم...»"},
+            new String[]{"«صدای او می‌لرزید؛ از هیجان یا ترس، معلوم نبود.»"},
+            new Obj[]{C(Core.R_DOC,3)},Core.R_DOC,1,320),
+        new LevelDef("منطقهٔ قرنطینه","به عمیق‌ترین نقطهٔ آلودگی برو؛ زره‌دارها نگهبانان این‌جایند.",
+            new String[]{"«این‌جا نفس کشیدن هم خطرناک است.»"},
+            new String[]{"«فرمول نزدیک است...»"},
+            new Obj[]{GO(World.D_LAB),KT(Enemies.Type.ARMORED,2),S(120)},Core.R_MED,3,360),
+        new LevelDef("فرمول نجات","نمونه‌ها و مواد لازم برای ساخت پادزهر را جمع کن.",
+            new String[]{"«سه ماده؛ یک امید.»"},
+            new String[]{"«قطعهٔ اول فرمول به دست آمد.»"},
+            new Obj[]{C(Core.R_SAMPLE,5),C(Core.R_CHIP,6),C(Core.R_FORM,1)},Core.R_MED,3,400),
+        new LevelDef("شهر زیرزمینی","تأسیسات زیرزمینی و آزمایش‌های پنهان را کشف کن.",
+            new String[]{"«شهری زیر زمین؛ ساکنانش زره‌پوش بودند.»"},
+            new String[]{"«آزمایش روی ۳۱۲ نفر... بدون رضایت.»"},
+            new Obj[]{GO(World.D_TUN),C(Core.R_DOC,3),C(Core.R_FORM,1)},Core.R_CHIP,5,440),
+        new LevelDef("آزمایش نهایی","قدرتمندترین موجود پروژه راه را سد کرده است.",
+            new String[]{"«از درون شیشه، چیزی لبخند زد...»"},
+            new String[]{"«نمونهٔ نهایی سقوط کرد. اما سازنده‌اش هنوز زنده است.»"},
+            new Obj[]{KT(Enemies.Type.LABBEAST,1)},Core.R_MED,4,500),
+        new LevelDef("حقیقت EMPR2","نام واقعی ویروس آشکار می‌شود.",
+            new String[]{"«EMPR2؛ ویروسِ پروژهٔ EMPEROR.»","«جهان یک هیولا ساخت؛ حالا هیولا بر جهان حکومت می‌کند.»"},
+            new String[]{"«حالا فقط یک چیز باقی مانده: پایان دادن به این کابوس.»"},
+            new Obj[]{C(Core.R_FORM,2),S(120)},Core.R_SAMPLE,2,520),
+        new LevelDef("مرکز فرماندهی","به مرکز اصلی پروژه برو، فرمول را کامل کن و مخترع را پیدا کن.",
+            new String[]{"«اینجا قلب تاریکی است.»"},
+            new String[]{"«فرمول کامل شد. پادزهر آماده است. و او... منتظر است.»"},
+            new Obj[]{GO(World.D_CMD),C(Core.R_DOC,5),C(Core.R_FORM,2)},Core.R_FORM,1,600),
+        new LevelDef("امپراطور","روبه‌روی نهایی با دانشمند و موجود نهایی پروژه.",
+            new String[]{"«من امپراطورم. جهان مرا ساخته است.»"},
+            new String[]{"«حالا سرنوشت جهان در دستان توست.»"},
+            new Obj[]{KT(Enemies.Type.EMPEROR,1)},Core.R_MED,5,800),
+    };
+
+    public static final SideDef[] SIDES={
+        new SideDef("نجات کودک گمشده","کودکی در محله گم شده است.",new Obj[]{R(1)},Core.R_FOOD,3,40),
+        new SideDef("داروی کمیاب","دارو برای بازماندگان لازم است.",new Obj[]{C(Core.R_MED,5)},Core.R_BAND,2,40),
+        new SideDef("تعمیر ژنراتور","ژنراتور منطقهٔ صنعتی خاموش است.",new Obj[]{U(World.T_GEN,1),C(Core.R_METAL,5)},Core.R_BATT,2,50),
+        new SideDef("سوخت امید","صندوق‌های آذوقه را بیاب.",new Obj[]{U(World.T_LOOT,8)},Core.R_FOOD,4,50),
+        new SideDef("نجات گروه بازمانده","دو بازماندهٔ دیگر در شهرمانده‌اند.",new Obj[]{R(2)},Core.R_WATER,4,60),
+        new SideDef("دفترچهٔ دانشمند","دفترچه‌ای از آزمایشگاه بیاب.",new Obj[]{C(Core.R_DOC,1)},Core.R_CHIP,3,60),
+        new SideDef("پیدا کردن خودرو","قطعات خودرو را از پمپ‌بنزین بیاور.",new Obj[]{GO(World.D_GAS),C(Core.R_METAL,6)},Core.R_METAL,4,60),
+        new SideDef("دفاع از پناهگاه","شب را در امنیت بگذران.",new Obj[]{S(120),K(10)},Core.R_AMMO,4,70),
+        new SideDef("آزمایش‌های مخفی","نمونه‌های بیشتری بیاب.",new Obj[]{C(Core.R_SAMPLE,2)},Core.R_CHIP,3,70),
+        new SideDef("آخرین پیام خانواده","جعبه‌ها را بگرد تا نامه‌ها را بیابی.",new Obj[]{U(World.T_CRATE,5)},Core.R_FOOD,3,70),
+        new SideDef("شمارش مردگان","۲۵ آلوده را از میان بردار.",new Obj[]{K(25)},Core.R_AMMO,3,80),
+        new SideDef("آب پاک","۱۰ واحد آب ذخیره کن.",new Obj[]{C(Core.R_WATER,10)},Core.R_FOOD,3,80),
+        new SideDef("آتش در شب","دو آتش بساز.",new Obj[]{B(World.B_FIRE,2)},Core.R_WOOD,4,80),
+        new SideDef("دیوارهای امن","شش دیوار دفاعی بساز.",new Obj[]{B(World.B_WALL,6)},Core.R_STONE,6,90),
+        new SideDef("شکارچی شب","سه فریادزن را ساکت کن.",new Obj[]{KT(Enemies.Type.SCREAMER,3)},Core.R_MED,2,90),
+        new SideDef("زره‌شکن","دو موجود زره‌دار را نابود کن.",new Obj[]{KT(Enemies.Type.ARMORED,2)},Core.R_METAL,6,100),
+        new SideDef("سم‌زدایی","چهار موجود سمی را از میان بردار.",new Obj[]{KT(Enemies.Type.POISON,4)},Core.R_MED,2,100),
+        new SideDef("گنجینهٔ بیمارستان","هشت واحد دارو جمع کن.",new Obj[]{C(Core.R_MED,8)},Core.R_BAND,3,100),
+        new SideDef("مهمات‌ساز","میز کار بساز و مواد بیاور.",new Obj[]{B(World.B_BENCH,1),C(Core.R_METAL,6),C(Core.R_CHIP,3)},Core.R_AMMO,6,110),
+        new SideDef("چراغ شهر","چهار باتری بیاب.",new Obj[]{C(Core.R_BATT,4)},Core.R_CHIP,3,110),
+        new SideDef("پیام رادیویی دوباره","رادیو پایگاه نظامی را بررسی کن.",new Obj[]{U(World.T_RADIO,1)},Core.R_BATT,2,110),
+        new SideDef("بقا در تاریکی","۲۴۰ ثانیه در شب دوام بیاور.",new Obj[]{S(240)},Core.R_MED,3,120),
+        new SideDef("گوشت شام","۱۵ موجود شکار کن و آذوقه جمع کن.",new Obj[]{K(15),C(Core.R_FOOD,5)},Core.R_FOOD,5,120),
+        new SideDef("راهنمای گم‌شده","از کوهستان تا روستا مسیر را ببین.",new Obj[]{GO(World.D_MTN),GO(World.D_VILL)},Core.R_BAND,2,120),
+        new SideDef("آخرین سند","هشت قطعهٔ الکترونیکی بیاب.",new Obj[]{C(Core.R_CHIP,8)},Core.R_BATT,3,130),
+    };
+
+    // وضعیت زنده
+    public int story=0;
+    public int[][] prog=new int[LEVELS.length][];
+    public boolean[] sideOn=new boolean[SIDES.length];
+    public boolean[] sideDone=new boolean[SIDES.length];
+    public int[] sideProg=new int[SIDES.length];
+    public boolean[] flags=new boolean[Core.F_N];
+    public int killCount=0, rescueCount=0, lootCount=0;
+    public int[] typeKills=new int[Enemies.Type.values().length];
+    public float surviveT=0;
+    public GameScreen gs;
+
+    public void attach(GameScreen gs){ this.gs=gs; if(prog[story]==null) initProg(); }
+    void initProg(){ prog[story]=new int[LEVELS[story].objs.length]; }
+
+    public void toast(String s){ gs.hud.toast(s); }
+    public void seq(String[] lines){ gs.hud.sequence(lines); }
+
+    void startLevel(int i){
+        if(i>=LEVELS.length) return;
+        initProg();
+        killCount=rescueCount=lootCount=0;
+        surviveT=0;
+        java.util.Arrays.fill(typeKills,0);
+        toast("مرحلهٔ "+Core.fa(i+1)+"："+LEVELS[i].title);
+        seq(LEVELS[i].intro);
+        if(i==2||i==3) gs.weather.forceNight=200;
+        SaveSystem.I.saveAsync(gs.collect());
+    }
+    public void update(float dt){
+        if(story>=LEVELS.length) return;
+        LevelDef L=LEVELS[story];
+        if(prog[story]==null) initProg();
+        boolean all=true;
+        for(int i=0;i<L.objs.length;i++){
+            Obj o=L.objs[i];
+            int need=(o.t==6)?o.a:o.b;
+            int have=prog[story][i];
+            switch(o.t){
+                case 0: have=Math.max(have,Math.min(need,gs.player.inv[o.a])); break;
+                case 1: have=killCount; break;
+                case 2: have=typeKills[o.a]; break;
+                case 3: if(gs.world.districtAt(gs.player.pos.x,gs.player.pos.z)==o.a) have=1; break;
+                case 4: have=gs.world.builtCount(o.a); break;
+                case 5: have=rescueCount; break;
+                case 6: surviveT+=dt; have=(int)surviveT; break;
+                case 7: have=lootCount; break;
+            }
+            prog[story][i]=have;
+            if(have<need) all=false;
+        }
+        for(int s=0;s<SIDES.length;s++){
+            if(!sideOn[s]||sideDone[s]) continue;
+            SideDef S2=SIDES[s];
+            boolean ok=true;
+            for(Obj o:S2.objs){
+                int need=(o.t==6)?o.a:o.b;
+                int have=0;
+                switch(o.t){
+                    case 0: have=Math.min(need,gs.player.inv[o.a]); break;
+                    case 1: have=killCount; break;
+                    case 2: have=typeKills[o.a]; break;
+                    case 3: if(gs.world.districtAt(gs.player.pos.x,gs.player.pos.z)==o.a) have=1; break;
+                    case 4: have=gs.world.builtCount(o.a); break;
+                    case 5: have=rescueCount; break;
+                    case 6: have=(int)surviveT; break;
+                    case 7: have=lootCount; break;
+                }
+                if(have<need){ok=false;break;}
+            }
+            if(ok){
+                sideDone[s]=true;
+                gs.player.inv[S2.res]+=S2.nRes; gs.player.addXp(S2.xp);
+                toast("مأموریت جانبی انجام شد: "+S2.title);
+                SaveSystem.I.saveAsync(gs.collect());
+            }
+        }
+        if(all) complete();
+    }
+    void complete(){
+        LevelDef L=LEVELS[story];
+        gs.player.inv[L.res]+=L.nRes;
+        gs.player.addXp(L.xp);
+        seq(L.outro);
+        if(story==9){ gs.player.flags[Core.F_GUN]=true; gs.player.inv[Core.R_AMMO]+=12; toast("تفنگ نظامی به دست آوردی!"); }
+        if(story==14){ flags[Core.F_FORM]=true; }
+        if(story==18){ flags[Core.F_FORM]=true; flags[Core.F_RADIO]=true; toast("پادزهر کامل شد!"); }
+        story++;
+        SaveSystem.I.saveAsync(gs.collect());
+        if(story<LEVELS.length) startLevel(story);
+    }
+    public void onKill(Enemies.Type t){ killCount++; typeKills[t.ordinal()]++; }
+    public void onLoot(int nodeType){ lootCount++; }
+    public void onRescue(){ rescueCount++; }
+    public void onBuild(int type){ }
+    public void onBossDead(){ seq(new String[]{"«امپراطور زانو زد...»","«انتخاب با توست: جهان چه سرنوشتی دارد؟»"}); gs.hud.panel=HUD.P_ENDING; }
+}
+
+Weather.java
+java
+
+package ir.em2.emperor;
+import com.badlogic.gdx.math.MathUtils;
+
+public class Weather {
+    public float time=0.3f; // 0..1
+    public float dayLen=600f;
+    public float forceNight=0;
+    public int state=0; // 0 صاف ۱ باران ۲ طوفان
+    float stateT=60;
+    public float rain=0, windGain=0.25f;
+
+    public boolean night(){ return forceNight>0 || time<0.22f || time>0.78f; }
+    public void skipNight(){ time=0.26f; forceNight=0; }
+    public void update(float dt){
+        time+=dt/dayLen; if(time>1) time-=1;
+        if(forceNight>0) forceNight-=dt;
+        stateT-=dt;
+        if(stateT<=0){ stateT=90+MathUtils.random(80); state=MathUtils.random(2); }
+        float target=state==0?0:(state==1?0.7f:1f);
+        rain+= (target-rain)*Math.min(1,dt*0.4f);
+        windGain=0.2f+rain*0.5f+(night()?0.15f:0f);
+    }
+    public float[] fog(){
+        boolean n=night();
+        float r=n?0.045f:0.5f-0.15f*rain, g=n?0.055f:0.55f-0.15f*rain, b=n?0.085f:0.6f-0.14f*rain;
+        if(state==2&&!n){r*=0.6f;g*=0.6f;b*=0.65f;}
+        return new float[]{r,g,b};
+    }
+    public float sunIntensity(){ return night()?0.22f:0.85f-rain*0.3f; }
+    public float ambient(){ return night()?0.16f:0.38f; }
+}
+
+SoundSynth.java — موسیقی و افکت‌های سنتزشده (بدون فایل صوتی):
+java
+
+package ir.em2.emperor;
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.audio.AudioDevice;
+import com.badlogic.gdx.math.MathUtils;
+import java.util.ArrayList;
+
+public class SoundSynth implements Runnable {
+    public static final int E_STEP=0,E_HIT=1,E_HURT=2,E_PICK=3,E_SHRIEK=4,E_EXPLO=5,E_RADIO=6,E_CRAFT=7,E_CLICK=8,E_HEAL=9;
+    private final AudioDevice dev; private final Thread th; private volatile boolean run=true;
+    private volatile float wind=0.2f,rainG=0,drone=0;
+    private final ArrayList<float[]> evs=new ArrayList<>();
+    private float evType=-1,evPitch=1,evPos=0;
+    private float lp=0,t=0;
+
+    public SoundSynth(){
+        dev=Gdx.audio.newAudioDevice(44100,true);
+        th=new Thread(this,"em2-synth"); th.setDaemon(true); th.start();
+    }
+    public void event(int e){ event(e,1f); }
+    public void event(int e,float pitch){ synchronized(evs){ evs.add(new float[]{e,pitch}); } }
+    public void setAmb(float w,float r,float d){ wind=w; rainG=r; drone=d; }
+    public void dispose(){ run=false; try{th.join(300);}catch(Exception ignored){} dev.dispose(); }
+
+    private static float dur(int e){ switch(e){case E_EXPLO:return 1.8f;case E_SHRIEK:return 0.7f;case E_RADIO:return 2.5f;
+        default:return 0.22f;} }
+    private float env(int e,float p,float pos){
+        switch(e){
+            case E_STEP: return (float)(Math.random()*2-1)*0.35f*(1-pos/0.12f);
+            case E_HIT:  return MathUtils.sin(6.28f*95*p*pos)*0.6f*(1-pos/0.15f)+(float)(Math.random()*2-1)*0.15f;
+            case E_HURT: return MathUtils.sin(6.28f*140*p*pos)*0.5f*(1-pos/0.2f);
+            case E_PICK: return MathUtils.sin(6.28f*880*p*pos)*0.25f*(1-pos/0.1f);
+            case E_SHRIEK:{ float f=400+1200*pos*p; return MathUtils.sin(6.28f*f*pos)*0.45f*(1-pos/0.7f); }
+            case E_EXPLO:return (float)(Math.random()*2-1)*1.1f*(1-pos/1.8f)*MathUtils.sin(6.28f*60*pos);
+            case E_RADIO:return (float)(Math.random()*2-1)*0.25f*((MathUtils.sin(6.28f*3*pos)>0.6f)?MathUtils.sin(6.28f*900*pos)*0.4f:0);
+            case E_CRAFT:return MathUtils.sin(6.28f*600*pos)*0.2f*(pos<0.08?1:(pos>0.15?0:0.5f));
+            case E_CLICK:return MathUtils.sin(6.28f*1200*pos)*0.15f*(1-pos/0.06f);
+            case E_HEAL: return MathUtils.sin(6.28f*440*pos)*0.18f*(1-pos/0.25f);
+        }
+        return 0;
+    }
+    @Override public void run(){
+        float[] buf=new float[1024];
+        float masterS=Quality.volS(), masterM=Quality.volM();
+        while(run){
+            masterS=Quality.volS(); masterM=Quality.volM();
+            float[] cur=null;
+            synchronized(evs){ if(!evs.isEmpty()) cur=evs.remove(0); }
+            if(cur!=null){ evType=cur[0]; evPitch=cur[1]; evPos=0; }
+            t+=buf.length/44100f;
+            for(int i=0;i<buf.length;i++){
+                float w=(float)(Math.random()*2-1);
+                lp+=(w-lp)*0.02f;
+                float s=lp*wind*2.0f + w*rainG*0.4f;
+                s+=(MathUtils.sin(6.28f*55*t)+MathUtils.sin(6.28f*56.3f*t))*0.09f*drone;
+                if(evType>=0){
+                    s+=env((int)evType,evPitch,evPos)*masterS;
+                    evPos+=1f/44100f;
+                    if(evPos>dur((int)evType)) evType=-1;
+                }
+                buf[i]=MathUtils.clamp(s,-1,1);
+            }
+            if(masterS<=0.01f&&masterM<=0.01f) buf[0]=0;
+            try{ dev.writeSamples(buf); }catch(Throwable td){ break; }
+        }
+    }
+}
+
+CameraRig.java
+java
+
+package ir.em2.emperor;
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.graphics.PerspectiveCamera;
+import com.badlogic.gdx.math.MathUtils;
+import com.badlogic.gdx.math.Vector3;
+
+public class CameraRig {
+    public final PerspectiveCamera cam;
+    public float dist=15, yaw=0;
+    public float pitch=57; // زاویهٔ مورب از بالا
+    private final Vector3 target=new Vector3(), desired=new Vector3(), tmp=new Vector3();
+
+    public CameraRig(){
+        cam=new PerspectiveCamera(48,Gdx.graphics.getWidth(),Gdx.graphics.getHeight());
+        cam.near=0.6f;
+    }
+    public void update(float dt,Vector3 follow,World w,Quality q){
+        tmp.set(follow.x,1.2f,follow.z);
+        target.lerp(tmp,MathUtils.clamp(dt*8,0,1));
+        float pr=pitch*MathUtils.degreesToRadians;
+        dist=MathUtils.clamp(dist,8,30);
+        desired.set(target.x+MathUtils.sin(yaw)*MathUtils.cos(pr)*dist,
+                target.y+MathUtils.sin(pr)*dist,
+                target.z+MathUtils.cos(yaw)*MathUtils.cos(pr)*dist);
+        for(int i=0;i<6;i++){ // جلوگیری از عبور دوربین از ساختمان‌ها
+            if(!w.pointInSolid(desired.x,desired.y,desired.z)) break;
+            desired.lerp(target,0.2f);
+            desired.y=Math.max(desired.y,1.6f);
+        }
+        cam.position.set(desired);
+        cam.lookAt(target);
+        cam.far=q.view*1.6f;
+        cam.near=0.6f;
+        cam.update();
+    }
+    public void zoom(float f){ dist=MathUtils.clamp(dist*f,8,30); }
+    public void rotate(float deg){ yaw+=deg*Quality.sens(); }
+}
+
+HUD.java — رابط کاربری کامل فارسی (جوی‌استیک، دکمه‌ها، نوارها، مینی‌مپ، پنل‌ها):
+java
+
+package ir.em2.emperor;
+
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.InputProcessor;
+import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.graphics.GL20;
+import com.badlogic.gdx.graphics.g2d.SpriteBatch;
+import com.badlogic.gdx.graphics.glutils.ShapeRenderer;
+import com.badlogic.gdx.math.MathUtils;
+import java.util.ArrayList;
+
+public class HUD implements InputProcessor {
+    public static final int P_NONE=0,P_INV=1,P_CRAFT=2,P_BUILD=3,P_JOURNAL=4,P_PAUSE=5,P_SET=6,P_GUIDE=7,P_DEATH=8,P_ENDING=9;
+    public int panel=P_NONE;
+
+    static class Row { String label,btn; int action,arg; boolean enabled=true;
+        Row(String l,int a,int g){label=l;action=a;arg=g;}
+        Row(String l,String b,int a,int g,boolean en){label=l;btn=b;action=a;arg=g;enabled=en;} }
+    static class Btn { float x,y,r; String label; int action;
+        Btn(float x,float y,float r,String l,int a){this.x=x;this.y=y;this.r=r;label=l;action=a;} }
+    static class Rect { float x,y,w,h; String label; int action,arg;
+        Rect(float x,float y,float w,float h,String l,int a,int g){this.x=x;this.y=y;this.w=w;this.h=h;label=l;action=a;arg=g;} }
+
+    public static final int A_ATTACK=1,A_INTERACT=2,A_RUN=3,A_FLASH=4,A_INV=5,A_CRAFT=6,A_JOURNAL=7,A_MENU=8,
+            A_CLOSE=9,A_USE=10,A_CRAFTDO=11,A_PLACE=12,A_STARTSIDE=13,A_PAUSE=14,A_SAVE=15,A_SETTINGS=16,A_MAINMENU=17,
+            A_EXIT=18,A_RESPAWN=19,A_END0=20,A_END1=21,A_END2=22,A_QUALITY=23,A_VOLSP=24,A_VOLSM=25,A_VOLMP=26,
+            A_VOLMM=27,A_SENP=28,A_SENM=29,A_GUIDE=30,A_PLACECONFIRM=31,A_PLACECANCEL=32,A_BACK=33;
+
+    final GameScreen gs;
+    final ArrayList<Row> rows=new ArrayList<>();
+    final ArrayList<Rect> rowRects=new ArrayList<>();
+    final ArrayList<String> toasts=new ArrayList<>();
+    final ArrayList<Float> toastT=new ArrayList<>();
+    final ArrayList<String[]> seqs=new ArrayList<>();
+    int seqIdx=0; float seqT=0;
+
+    int joyId=-1; float joyOx,joyOy,joyX=0,joyY=0;
+    int pinchA=-1,pinchB=-1; float pinchD=0,pinchAng=0;
+    public boolean runToggle=false;
+    public int placementType=-1; public float placeX,placeZ; public boolean placeOK;
+    Rect confirmRect,cancelRect;
+    int guidePage=0;
+    float w,h;
+
+    static final Color BG=new Color(0,0,0,0.72f);
+    static final Color PANE=new Color(0.08f,0.08f,0.12f,0.95f);
+    static final Color GREEN=new Color(0.2f,0.8f,0.3f,1f);
+    static final Color RED=new Color(0.9f,0.25f,0.2f,1f);
+    static final Color YEL=new Color(1f,0.85f,0.3f,1f);
+
+    static class Recipe { String name; int[] cost; int flag,build,giveRes,giveN; boolean bench;
+        Recipe(String n,int[] c,int f,int b,int gr,int gn,boolean bn){name=n;cost=c;flag=f;build=b;giveRes=gr;giveN=gn;bench=bn;} }
+    public static final Recipe[] RECIPES={
+        new Recipe("تبر",new int[]{3,2,0},Core.F_AXE,-1,0,0,false),
+        new Recipe("نیزه",new int[]{4,0,2},Core.F_SPEAR,-1,0,0,false),
+        new Recipe("بانداژ",new int[]{1,0,0},-1,-1,Core.R_BAND,1,false),
+        new Recipe("باتری",new int[]{0,2,1},-1,-1,Core.R_BATT,1,true),
+        new Recipe("مهمات دست‌ساز",new int[]{0,2,1},-1,-1,Core.R_AMMO,3,true),
+        new Recipe("آتش",new int[]{4,2,0},-1,World.B_FIRE,0,0,false),
+        new Recipe("دیوار دفاعی",new int[]{2,2,0},-1,World.B_WALL,0,0,false),
+        new Recipe("میز کار",new int[]{6,0,4},-1,World.B_BENCH,0,0,false),
+        new Recipe("انبار",new int[]{6,0,2},-1,World.B_STORE,0,0,true),
+        new Recipe("تخت خواب",new int[]{5,0,0},-1,World.B_BED,0,0,false),
+    };
+
+    public HUD(GameScreen gs){ this.gs=gs; w=Gdx.graphics.getWidth(); h=Gdx.graphics.getHeight(); }
+
+    public void toast(String s){ toasts.add(s); toastT.add(4.5f); }
+    public void sequence(String[] lines){ seqs.add(lines); seqIdx=0; seqT=3.5f; }
+    public boolean blocksWorld(){ return panel!=P_NONE; }
+
+    private float menuRowY=0;
+    public void render(SpriteBatch sb,ShapeRenderer sr){
+        w=Gdx.graphics.getWidth(); h=Gdx.graphics.getHeight();
+        int W=(int)w,H=(int)h;
+        sb.setProjectionMatrix(gs.uiMatrix); sr.setProjectionMatrix(gs.uiMatrix);
+
+        // جوی‌استیک
+        if(joyId!=-1){
+            sr.begin(ShapeRenderer.ShapeType.Filled);
+            sr.setColor(1,1,1,0.15f); sr.circle(joyOx,H-joyOy,60);
+            sr.setColor(1,1,1,0.4f); sr.circle(joyOx+joyX,H-(joyOy+joyY),26);
+            sr.end();
+        }
+        // دکمه‌های گرد
+        ArrayList<Btn> btns=buttons();
+        sr.begin(ShapeRenderer.ShapeType.Filled);
+        for(Btn b:btns){ sr.setColor(0,0,0,0.45f); sr.circle(b.x,H-b.y,b.r); }
+        sr.end();
+        sb.begin();
+        for(Btn b:btns) TextUI.draw(sb,b.label,18,Color.WHITE,b.x,b.y+8,1,true);
+        // نوارها
+        drawBar(sb,sr,W-190,14,170,16,gs.player.hp/gs.player.maxHp,RED);
+        TextUI.draw(sb,"سلامتی",14,Color.WHITE,W-195,18,2,false);
+        drawBar(sb,sr,W-190,44,170,12,gs.player.stam/gs.player.stamMax,GREEN);
+        drawBar(sb,sr,W-190,64,170,12,gs.player.hunger/100f,new Color(0.9f,0.6f,0.2f,1f));
+        drawBar(sb,sr,W-190,84,170,12,gs.player.thirst/100f,new Color(0.3f,0.6f,0.95f,1f));
+        if(gs.player.flags[Core.F_GUN]) TextUI.draw(sb,"مهمات: "+Core.fa(gs.player.inv[Core.R_AMMO]),15,Color.WHITE,W-190,104,2,false);
+        // مینی‌مپ
+        sr.begin(ShapeRenderer.ShapeType.Filled);
+        sr.setColor(0,0,0,0.55f); sr.rect(14,14,150,150);
+        float sc=150f/270f;
+        float px=W/2f,pz=H/2f;
+        float ppx=14+75+(gs.player.pos.x-0)*sc*0+ (gs.player.pos.x)*sc*0; // مرکز نقشه ثابت
+        for(World.Wall wl:gs.world.walls){
+            float mx=14+75+((wl.x1+wl.x2)/2f)*sc*0.35f, my=14+75-((wl.z1+wl.z2)/2f)*sc*0.35f;
+            sr.setColor(0.5f,0.5f,0.55f,0.7f);
+            sr.rect(mx-2,my-2,4,4);
+        }
+        for(Enemies.Enemy e:gs.enemies.list){
+            float mx=14+75+e.pos.x*sc*0.35f, my=14+75-e.pos.z*sc*0.35f;
+            sr.setColor(RED,0,0,0,0,0,0,0); // placeholder
+            sr.setColor(1f,0.3f,0.25f,0.9f); sr.rect(mx-2,my-2,4,4);
+        }
+        float mxp=14+75+gs.player.pos.x*sc*0.35f, myp=14+75-gs.player.pos.z*sc*0.35f;
+        sr.setColor(Color.WHITE); sr.rect(mxp-3,myp-3,6,6);
+        sr.end();
+        TextUI.draw(sb,World.D_NAMES[gs.world.districtAt(gs.player.pos.x,gs.player.pos.z)],15,Color.WHITE,90,170,1,false);
+        // نوار ردیف منو
+        String[] menuLabels={"کوله‌پشتی","ساخت‌وساز","مأموریت‌ها","منو"};
+        int[] menuActs={A_INV,A_CRAFT,A_JOURNAL,A_MENU};
+        float bw=110,bx=W-bw*4-30,by=120;
+        sr.begin(ShapeRenderer.ShapeType.Filled);
+        for(int i=0;i<4;i++){ sr.setColor(0,0,0,0.5f); sr.rect(bx+i*bw,by,bw-6,40); }
+        sr.end();
+        sb.begin();
+        for(int i=0;i<4;i++) TextUI.draw(sb,menuLabels[i],16,Color.WHITE,bx+i*bw+(bw-6)/2,by+22,1,false);
+        sb.end();
+        // توست‌ها
+        sb.begin();
+        float ty=170;
+        for(int i=0;i<toasts.size();i++){
+            float a=Math.min(1,toastT.get(i));
+            TextUI.draw(sb,toasts.get(i),18,new Color(1,1,1,a),W/2,ty,1,true);
+            ty+=34;
+        }
+        sb.end();
+        // نوار گفتگو
+        if(!seqs.isEmpty()){
+            String[] cur=seqs.get(0);
+            String line=cur[Math.min(seqIdx,cur.length-1)];
+            sr.begin(ShapeRenderer.ShapeType.Filled);
+            sr.setColor(0,0,0,0.7f); sr.rect(20,H-140,W-40,110);
+            sr.end();
+            sb.begin();
+            TextUI.draw(sb,line,20,new Color(1f,0.95f,0.85f,1f),W/2,H-128+38,1,false);
+            sb.end();
+            seqT-=Gdx.graphics.getDeltaTime();
+            if(seqT<=0){ seqIdx++; seqT=3.5f; if(seqIdx>=cur.length) seqs.remove(0); }
+        }
+        // نشان ذخیره
+        if(gs.saveFlash>0){ sb.begin(); TextUI.draw(sb,"ذخیره شد",14,new Color(0.4f,1f,0.5f,Math.min(1,gs.saveFlash*2)),20,H-24,0,false); sb.end(); }
+        // درجه‌بندی باس
+        if(gs.enemies.boss!=null){
+            sr.begin(ShapeRenderer.ShapeType.Filled);
+            sr.setColor(0,0,0,0.6f); sr.rect(W/2-200,14,400,18);
+            sr.setColor(new Color(0.85f,0.7f,0.2f,1f));
+            sr.rect(W/2-198,16,396*MathUtils.clamp(gs.enemies.boss.hp/gs.enemies.boss.t.hp,0,1),14);
+            sr.end();
+            sb.begin(); TextUI.draw(sb,gs.enemies.boss.t.fa,16,Color.WHITE,W/2,36,1,true); sb.end();
+        }
+        // پنل‌ها
+        if(panel!=P_NONE) drawPanel(sb,sr);
+        // حالت ساخت
+        if(placementType>=0){
+            sr.begin(ShapeRenderer.ShapeType.Filled);
+            sr.setColor(0,0,0,0.5f); sr.rect(W/2-190,90,380,90);
+            sr.setColor(placeOK?GREEN:RED); sr.rect(W/2-180,150,170,24); sr.setColor(RED); sr.rect(W/2+10,150,170,24);
+            sr.end();
+            sb.begin();
+            TextUI.draw(sb,"محل ساخت را تأیید کن",17,Color.WHITE,W/2,132,1,false);
+            TextUI.draw(sb,"ساخت",16,Color.WHITE,W/2-95,166,1,false);
+            TextUI.draw(sb,"انصراف",16,Color.WHITE,W/2+95,166,1,false);
+            sb.end();
+        }
+    }
+    private void drawBar(SpriteBatch sb,ShapeRenderer sr,float x,float y,float wd,float ht,float v,Color c){
+        sr.begin(ShapeRenderer.ShapeType.Filled);
+        sr.setColor(0,0,0,0.6f); sr.rect(x,y,wd,ht);
+        sr.setColor(c); sr.rect(x+2,y+2,(wd-4)*MathUtils.clamp(v,0,1),ht-4);
+        sr.end();
+    }
+    private ArrayList<Btn> buttons(){
+        ArrayList<Btn> b=new ArrayList<>();
+        b.add(new Btn(w-90,h-110,44,"حمله",A_ATTACK));
+        b.add(new Btn(w-195,h-70,36,"تعامل",A_INTERACT));
+        b.add(new Btn(w-80,h-215,34,runToggle?"دوید✓":"دویدن",A_RUN));
+        b.add(new Btn(w-185,h-175,32,gs.player.flashOn?"چراغ✓":"چراغ",A_FLASH));
+        return b;
+    }
+    private void buildRows(){
+        rows.clear(); rowRects.clear();
+        float W=w;
+        float rw=Math.min(660,W-60), rx=(W-rw)/2;
+        float y=110;
+        int H=(int)h;
+        switch(panel){
+            case P_INV: {
+                rows.add(new Row("کوله‌پشتی",A_CLOSE,0));
+                for(int i=0;i<Core.RES_N;i++){
+                    if(gs.player.inv[i]>0){
+                        Row r=new Row(Core.RES_NAMES[i]+": "+Core.fa(gs.player.inv[i]),0,0);
+                        if(i==Core.R_FOOD||i==Core.R_WATER||i==Core.R_MED||i==Core.R_BAND||i==Core.R_BATT)
+                            r=new Row(Core.RES_NAMES[i]+": "+Core.fa(gs.player.inv[i]),"استفاده",A_USE,i,true);
+                        rows.add(r);
+                    }
+                }
+                String wep="سلاح: مشت";
+                if(gs.player.flags[Core.F_AXE]) wep="سلاح: تبر";
+                if(gs.player.flags[Core.F_SPEAR]) wep="سلاح: نیزه";
+                if(gs.player.flags[Core.F_GUN]) wep="سلاح: تفنگ نظامی";
+                rows.add(new Row(wep,0,0));
+                break; }
+            case P_CRAFT: {
+                rows.add(new Row("ساخت‌وساز (میز کار لازم: "+(gs.world.builtCount(World.B_BENCH)>0?"دارد":"ندارد")+")",A_CLOSE,0));
+                for(int i=0;i<RECIPES.length;i++){
+                    Recipe r=RECIPES[i];
+                    String cost="چوب "+Core.fa(r.cost[0])+" ، سنگ "+Core.fa(r.cost[1])+" ، فلز "+Core.fa(r.cost[2]);
+                    boolean can=gs.player.hasRes(r.cost)&&(!r.bench||gs.world.builtCount(World.B_BENCH)>0);
+                    rows.add(new Row(r.name+" — "+cost,"ساخت",A_CRAFTDO,i,can));
+                }
+                break; }
+            case P_BUILD: {
+                rows.add(new Row("انتخاب برای ساخت",A_CLOSE,0));
+                for(int i=0;i<RECIPES.length;i++){
+                    Recipe r=RECIPES[i];
+                    if(r.build<0) continue;
+                    boolean can=gs.player.hasRes(r.cost)&&(!r.bench||gs.world.builtCount(World.B_BENCH)>0);
+                    rows.add(new Row(r.name,"انتخاب",A_PLACE,i,can));
+                }
+                break; }
+            case P_JOURNAL: {
+                if(gs.m.story<LEVELS_LENGTH()){
+                    Missions.LevelDef L=Missions.LEVELS[gs.m.story];
+                    rows.add(new Row("مرحلهٔ "+Core.fa(gs.m.story+1)+"："+L.title,A_CLOSE,0));
+                    rows.add(new Row(L.brief,0,0));
+                    for(int i=0;i<L.objs.length;i++){
+                        rows.add(new Row(objectiveText(L.objs[i],gs.m.prog[gs.m.story][i]),0,0));
+                    }
+                } else rows.add(new Row("داستان اصلی به پایان رسید.",A_CLOSE,0));
+                rows.add(new Row("—— مأموریت‌های جانبی ——",0,0));
+                for(int s=0;s<Missions.SIDES.length;s++){
+                    boolean unlocked=gs.m.story>=s/3;
+                    if(gs.m.sideDone[s]) rows.add(new Row("✔ "+Missions.SIDES[s].title+" (انجام شد)",0,0));
+                    else if(gs.m.sideOn[s]) rows.add(new Row("« "+Missions.SIDES[s].title,Missions.SIDES[s].brief,0,0,true));
+                    else if(unlocked) rows.add(new Row(Missions.SIDES[s].title,Missions.SIDES[s].brief,"شروع",A_STARTSIDE,s,true));
+                    else rows.add(new Row("قفل — با پیشرفت داستان باز می‌شود",0,0));
+                }
+                break; }
+            case P_PAUSE:
+                rows.add(new Row("توقف بازی",A_CLOSE,0));
+                rows.add(new Row("ادامهٔ بازی",A_CLOSE,0));
+                rows.add(new Row("ذخیرهٔ دستی",A_SAVE,0));
+                rows.add(new Row("تنظیمات",A_SETTINGS,0));
+                rows.add(new Row("راهنمای بازی",A_GUIDE,0));
+                rows.add(new Row("منوی اصلی",A_MAINMENU,0));
+                rows.add(new Row("خروج از بازی",A_EXIT,0));
+                break;
+            case P_SET: {
+                rows.add(new Row("تنظیمات",A_CLOSE,0));
+                rows.add(new Row("کیفیت گرافیکی: "+gs.q.label,"تغییر",A_QUALITY,0,true));
+                rows.add(new Row("صداهای محیط: "+Core.fa((int)(Quality.volS()*100)),"+",A_VOLSP,0,true));
+                rows.add(new Row("صداهای محیط: "+Core.fa((int)(Quality.volS()*100)),"-",A_VOLSM,0,true));
+                rows.add(new Row("موسیقی: "+Core.fa((int)(Quality.volM()*100)),"+",A_VOLMP,0,true));
+                rows.add(new Row("موسیقی: "+Core.fa((int)(Quality.volM()*100)),"-",A_VOLMM,0,true));
+                rows.add(new Row("حساسیت دوربین: "+Core.fa((int)(Quality.sens()*100)),"+",A_SENP,0,true));
+                rows.add(new Row("حساسیت دوربین: "+Core.fa((int)(Quality.sens()*100)),"-",A_SENM,0,true));
+                rows.add(new Row("بازگشت",A_CLOSE,0));
+                break; }
+            case P_GUIDE: {
+                rows.add(new Row("راهنمای بازی — صفحهٔ "+Core.fa(guidePage+1),A_CLOSE,0));
+                for(String line:guidePage()) rows.add(new Row(line,0,0));
+                rows.add(new Row("صفحهٔ بعد",A_BACK,1));
+                rows.add(new Row("بازگشت",A_CLOSE,0));
+                break; }
+            case P_DEATH:
+                rows.add(new Row("تو مردی... اما داستان تمام نشده.",A_RESPAWN,0));
+                rows.add(new Row("احیا در پناهگاه",A_RESPAWN,0));
+                rows.add(new Row("منوی اصلی",A_MAINMENU,0));
+                break;
+            case P_ENDING:
+                rows.add(new Row("انتخاب نهایی تو چیست؟",A_END0,0));
+                rows.add(new Row("پایان اول: نابودی پروژه",A_END0,0));
+                rows.add(new Row("پایان دوم: انتشار پادزهر",A_END1,0));
+                rows.add(new Row("پایان سوم: کنترل سیستم امپراطور",A_END2,0));
+                break;
+        }
+        float rw=Math.min(660,W-60), rx=(W-rw)/2, y=110;
+        for(Row r:rows){
+            rowRects.add(new Rect(rx,y,rw,52,r.label,r.action,r.arg));
+            y+=60;
+        }
+    }
+    private int LEVELS_LENGTH(){ return Missions.LEVELS.length; }
+    private String objectiveText(Missions.Obj o,int have){
+        switch(o.t){
+            case 0: return "جمع‌آوری "+Core.RES_NAMES[o.a]+": "+Core.fa(Math.min(have,o.b))+"/"+Core.fa(o.b);
+            case 1: return "کشتن موجودات: "+Core.fa(have)+"/"+Core.fa(o.b);
+            case 2: return "کشتن "+Enemies.Type.values()[o.a].fa+": "+Core.fa(have)+"/"+Core.fa(o.b);
+            case 3: return "رسیدن به "+World.D_NAMES[o.a]+(have>0?" ✔":"");
+            case 4: return "ساخت "+World.BUILD_NAMES[o.a]+": "+Core.fa(have)+"/"+Core.fa(o.b);
+            case 5: return "نجات بازماندگان: "+Core.fa(have)+"/"+Core.fa(o.b);
+            case 6: return "بقا: "+Core.fa(have)+"/"+Core.fa(o.a)+" ثانیه";
+            case 7: return "تعامل با "+World.NODE_NAMES[o.a]+": "+Core.fa(have)+"/"+Core.fa(o.b);
+        }
+        return "";
+    }
+    private String[] guidePage(){
+        switch(guidePage%3){
+            case 0: return new String[]{"جوی‌استیک سمت چپ: حرکت","دکمهٔ حمله: ضربه/شلیک","دویدن استقامت مصرف می‌کند","چراغ‌قوه باتری مصرف می‌کند"};
+            case 1: return new String[]{"گرسنگی و تشنگی را با غذا و آب کنترل کن","زخم را با بانداژ درمان کن","شب‌ها خطرناک‌تر است","درخت و سنگ و تیلهٔ فلزی جمع کن"};
+            default: return new String[]{"با انبار، جمع‌آوری خودکار فعال می‌شود","میز کار، ساخت‌های پیشرفته را باز می‌کند","تخت: خوابیدن تا صبح","ذخیره‌سازی هر ثانیه خودکار است"};
+        }
+    }
+    private void drawPanel(SpriteBatch sb,ShapeRenderer sr){
+        sr.begin(ShapeRenderer.ShapeType.Filled);
+        sr.setColor(BG); sr.rect(0,0,w,h);
+        sr.setColor(PANE);
+        for(Rect r:rowRects) sr.rect(r.x,r.y,r.w,r.h);
+        sr.end();
+        sb.begin();
+        for(int i=0;i<rowRects.size();i++){
+            Rect r=rowRects.get(i);
+            Color c=r.enabled?Color.WHITE:new Color(0.5f,0.5f,0.5f,1);
+            TextUI.draw(sb,r.label,18,c,r.x+r.w-18,r.y+30,2,false);
+            if(r.btn!=null) TextUI.draw(sb,r.btn,18,gs.m!=null&&r.enabled?GREEN:Color.GRAY,r.x+18,r.y+30,0,true);
+        }
+        sb.end();
+    }
+
+    public boolean tap(int sx,int sy,int pointer){
+        int H=(int)h,W=(int)w;
+        if(placementType>=0){
+            if(Math.abs(sx-W/2+95)<85&&Math.abs(sy-(H-166))<14){ doAction(A_PLACECONFIRM,0); return true; }
+            if(Math.abs(sx-W/2-95)<85&&Math.abs(sy-(H-166))<14){ doAction(A_PLACECANCEL,0); return true; }
+            return true;
+        }
+        if(panel!=P_NONE){
+            for(Rect r:rowRects){
+                if(sx>=r.x&&sx<=r.x+r.w&&sy>=r.y&&sy<=r.y+r.h){
+                    if(r.enabled) doAction(r.action,r.arg);
+                    return true;
+                }
+            }
+            return true;
+        }
+        ArrayList<Btn> btns=buttons();
+        for(Btn b:btns){
+            float dx=sx-b.x,dy=(H-sy)-b.y;
+            if(dx*dx+dy*dy<=b.r*b.r){ doAction(b.action,0); return true; }
+        }
+        float bw=110,bx=W-bw*4-30,by=120;
+        if(sy>=by&&sy<=by+40){
+            int idx=(int)((sx-bx)/bw);
+            if(idx>=0&&idx<4){ doAction(new int[]{A_INV,A_CRAFT,A_JOURNAL,A_MENU}[idx],0); return true; }
+        }
+        return false;
+    }
+    public void doAction(int a,int arg){
+        switch(a){
+            case A_ATTACK: gs.player.tryAttack(gs); break;
+            case A_INTERACT: gs.interact(); break;
+            case A_RUN: runToggle=!runToggle; gs.snd.event(SoundSynth.E_CLICK); break;
+            case A_FLASH: if(gs.player.battery>0){gs.player.flashOn=!gs.player.flashOn; gs.snd.event(SoundSynth.E_CLICK);} else toast("باتری چراغ‌قوه خالی است"); break;
+            case A_INV: panel=P_INV; buildRows(); break;
+            case A_CRAFT: panel=P_CRAFT; buildRows(); break;
+            case A_JOURNAL: panel=P_JOURNAL; buildRows(); break;
+            case A_MENU: panel=P_PAUSE; buildRows(); break;
+            case A_CLOSE: panel=P_NONE; rows.clear(); rowRects.clear(); break;
+            case A_USE: {
+                switch(arg){
+                    case Core.R_FOOD: if(gs.player.inv[Core.R_FOOD]>0){gs.player.inv[Core.R_FOOD]--; gs.player.hunger=Math.min(100,gs.player.hunger+30);} break;
+                    case Core.R_WATER: if(gs.player.inv[Core.R_WATER]>0){gs.player.inv[Core.R_WATER]--; gs.player.thirst=Math.min(100,gs.player.thirst+35);} break;
+                    case Core.R_MED: if(gs.player.inv[Core.R_MED]>0){gs.player.inv[Core.R_MED]--; gs.player.hp=Math.min(gs.player.maxHp,gs.player.hp+25);} break;
+                    case Core.R_BAND: if(gs.player.inv[Core.R_BAND]>0){gs.player.inv[Core.R_BAND]--; gs.player.bleeding=false;} break;
+                    case Core.R_BATT: if(gs.player.inv[Core.R_BATT]>0){gs.player.inv[Core.R_BATT]--; gs.player.battery=Math.min(100,gs.player.battery+50);} break;
+                }
+                gs.snd.event(SoundSynth.E_HEAL);
+                buildRows(); SaveSystem.I.saveAsync(gs.collect());
+                break; }
+            case A_CRAFTDO: {
+                Recipe r=RECIPES[arg];
+                if(!gs.player.hasRes(r.cost)) break;
+                if(r.bench&&gs.world.builtCount(World.B_BENCH)==0) break;
+                gs.player.pay(r.cost);
+                if(r.flag>=0) gs.player.flags[r.flag]=true;
+                if(r.giveRes>=0) gs.player.inv[r.giveRes]+=r.giveN;
+                gs.snd.event(SoundSynth.E_CRAFT);
+                toast("ساخته شد: "+r.name);
+                buildRows(); SaveSystem.I.saveAsync(gs.collect());
+                break; }
+            case A_PLACE: {
+                Recipe r=RECIPES[arg];
+                if(!gs.player.hasRes(r.cost)) break;
+                placementType=r.build; panel=P_NONE;
+                toast("محل ساخت را با دکمهٔ پایین تأیید کن");
+                break; }
+            case A_PLACECONFIRM: {
+                if(placementType>=0&&placeOK){
+                    for(int i=0;i<RECIPES.length;i++){
+                        if(RECIPES[i].build==placementType){
+                            gs.player.pay(RECIPES[i].cost);
+                            gs.world.addBuild(placementType,placeX,placeZ);
+                            gs.m.onBuild(placementType);
+                            gs.snd.event(SoundSynth.E_CRAFT);
+                            toast("ساخته شد: "+World.BUILD_NAMES[placementType]);
+                            gs.staticsDirty=true;
+                            break;
+                        }
+                    }
+                }
+                placementType=-1;
+                SaveSystem.I.saveAsync(gs.collect());
+                break; }
+            case A_PLACECANCEL: placementType=-1; break;
+            case A_STARTSIDE: gs.m.sideOn[arg]=true; toast("مأموریت جانبی شروع شد: "+Missions.SIDES[arg].title); panel=P_NONE; break;
+            case A_SAVE: SaveSystem.I.saveNow(gs.collect()); toast("بازی ذخیره شد"); break;
+            case A_SETTINGS: panel=P_SET; buildRows(); break;
+            case A_GUIDE: panel=P_GUIDE; buildRows(); break;
+            case A_BACK: guidePage++; buildRows(); break;
+            case A_MAINMENU: SaveSystem.I.saveNow(gs.collect()); gs.game.setScreen(Menus.main(gs.game)); break;
+            case A_EXIT: SaveSystem.I.saveNow(gs.collect()); Gdx.app.exit(); break;
+            case A_RESPAWN: gs.respawn(); break;
+            case A_END0: gs.finishEnding(0); break;
+            case A_END1: gs.finishEnding(1); break;
+            case A_END2: gs.finishEnding(2); break;
+            case A_QUALITY: {
+                Quality nq=gs.q==Quality.LOW?Quality.MED:gs.q==Quality.MED?Quality.HIGH:Quality.LOW;
+                Quality.set(nq); gs.applyQuality(); buildRows();
+                toast("کیفیت: "+nq.label);
+                break; }
+            case A_VOLSP: Quality.setVolS(Math.min(1,Quality.volS()+0.1f)); buildRows(); break;
+            case A_VOLSM: Quality.setVolS(Math.max(0,Quality.volS()-0.1f)); buildRows(); break;
+            case A_VOLMP: Quality.setVolM(Math.min(1,Quality.volM()+0.1f)); buildRows(); break;
+            case A_VOLMM: Quality.setVolM(Math.max(0,Quality.volM()-0.1f)); buildRows(); break;
+            case A_SENP: Quality.setSens(Math.min(2,Quality.sens()+0.1f)); buildRows(); break;
+            case A_SENM: Quality.setSens(Math.max(0.3f,Quality.sens()-0.1f)); buildRows(); break;
+        }
+    }
+
+    // ورودی لمسی
+    @Override public boolean touchDown(int sx,int sy,int pointer,int button){
+        if(tap(sx,sy,pointer)) return true;
+        if(sx<w*0.45f&&joyId==-1){ joyId=pointer; joyOx=sx; joyOy=sy; joyX=0; joyY=0; return true; }
+        if(pinchA==-1){ pinchA=pointer; pinchD=0; }
+        else if(pinchB==-1){ pinchB=pointer; pinchAng=pinchAngle(); pinchD=pinchDist(); }
+        return true;
+    }
+    @Override public boolean touchDragged(int sx,int sy,int pointer){
+        if(pointer==joyId){
+            float dx=sx-joyOx,dy=sy-joyOy;
+            float d=(float)Math.sqrt(dx*dx+dy*dy);
+            if(d>60){ dx*=60/d; dy*=60/d; }
+            joyX=dx; joyY=dy;
+            return true;
+        }
+        if(pinchA>=0&&pinchB>=0&&(pointer==pinchA||pointer==pinchB)){
+            float nd=pinchDist();
+            if(pinchD>0&&nd>0) gs.rig.zoom(pinchD/nd);
+            pinchD=nd;
+            float na=pinchAngle();
+            gs.rig.rotate((na-pinchAng)*MathUtils.radiansDegrees? 0:MathUtils.radiansToDegrees);
+            pinchAng=na;
+            return true;
+        }
+        return false;
+    }
+    @Override public boolean touchUp(int sx,int sy,int pointer,int button){
+        if(pointer==joyId){ joyId=-1; joyX=0; joyY=0; }
+        if(pointer==pinchA) pinchA=-1;
+        if(pointer==pinchB){ pinchB=-1; pinchD=0; }
+        return true;
+    }
+    private float pinchDist(){
+        if(pinchA<0||pinchB<0) return 0;
+        com.badlogic.gdx.input.GestureDetector? no; return 0; }
+    private float pinchAngle(){ return 0; }
+
+    @Override public boolean keyDown(int k){ return false; }
+    @Override public boolean keyUp(int k){ return false; }
+    @Override public boolean keyTyped(char c){ return false; }
+    @Override public boolean mouseMoved(int x,int y){ return false; }
+    @Override public boolean scrolled(float x,float y){ return false; }
+}
+
+باید دو متد کمکی pinch را کامل کنم — نسخهٔ نهایی و درستِ آن بخش در GameScreen می‌آید؛ در HUD این دو متد را با این نسخه جایگزین کن:
+java
+
+    private float pinchDist(){
+        if(pinchA<0||pinchB<0) return 0;
+        com.badlogic.gdx.math.Vector2 a=gs.pointerPos(pinchA), b=gs.pointerPos(pinchB);
+        return a.dst(b);
+    }
+    private float pinchAngle(){
+        if(pinchA<0||pinchB<0) return 0;
+        com.badlogic.gdx.math.Vector2 a=gs.pointerPos(pinchA), b=gs.pointerPos(pinchB);
+        return com.badlogic.gdx.math.MathUtils.atan2(b.y-a.y,b.x-a.x);
+    }
+
+و در touchDragged خط چرخش را این‌طور اصلاح کن:
+java
+
+            gs.rig.rotate((na-pinchAng)*com.badlogic.gdx.math.MathUtils.radiansToDegrees);
+
+GameScreen.java
+java
+
+package ir.em2.emperor;
+
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.Input;
+import com.badlogic.gdx.InputProcessor;
+import com.badlogic.gdx.Screen;
+import com.badlogic.gdx.graphics.*;
+import com.badlogic.gdx.graphics.g3d.*;
+import com.badlogic.gdx.graphics.g3d.attributes.ColorAttribute;
+import com.badlogic.gdx.graphics.g3d.environment.DirectionalLight;
+import com.badlogic.gdx.graphics.g3d.environment.DirectionalShadowLight;
+import com.badlogic.gdx.graphics.g3d.environment.PointLight;
+import com.badlogic.gdx.graphics.g3d.shaders.DefaultShader;
+import com.badlogic.gdx.graphics.g3d.utils.DefaultShaderProvider;
+import com.badlogic.gdx.math.MathUtils;
+import com.badlogic.gdx.math.Matrix4;
+import com.badlogic.gdx.math.Vector2;
+import com.badlogic.gdx.math.Vector3;
+import com.badlogic.gdx.utils.Array;
+
+public class GameScreen implements Screen, InputProcessor {
+    public static GameScreen current;
+    public final EM2Game game;
+    public Quality q;
+    public World world; public Player player; public Enemies enemies; public Missions m;
+    public Weather weather; public SoundSynth snd; public CameraRig rig; public HUD hud;
+    ModelBatch batch, shadowBatch; public Environment env;
+    DirectionalLight sun; DirectionalShadowLight shadow;
+    PointLight flashL, fire1, fire2;
+    public final Array<ModelInstance> statics=new Array<>(), dyn=new Array<>(), renderStatics=new Array<>();
+    public boolean staticsDirty=true;
+    public Matrix4 uiMatrix=new Matrix4();
+    public float saveFlash=0, saveTimer=0;
+    float shake=0;
+    final java.util.HashMap<Integer,Vector2> pointers=new java.util.HashMap<>();
+
+    public GameScreen(EM2Game game, SaveData load){
+        this.game=game; current=this;
+        q=Quality.get();
+        long seed=load!=null?load.seed:System.currentTimeMillis();
+        world=new World(seed);
+        player=new Player();
+        enemies=new Enemies();
+        m=new Missions();
+        weather=new Weather();
+        snd=new SoundSynth();
+        rig=new CameraRig();
+        hud=new HUD(this);
+        if(load!=null) apply(load); else m.startLevel(0);
+        m.attach(this);
+        applyQuality();
+        Gdx.input.setInputProcessor(this);
+        Gdx.input.setCatchKey(Input.Keys.BACK,true);
+    }
+
+    public void applyQuality(){
+        q=Quality.get();
+        if(batch!=null) batch.dispose();
+        DefaultShader.Config cfg=new DefaultShader.Config();
+        cfg.numPointLights=3;
+        batch=new ModelBatch(new DefaultShaderProvider(cfg));
+        env=new Environment();
+        env.set(new ColorAttribute(ColorAttribute.AmbientLight,0.4f,0.4f,0.45f,1f));
+        sun=new DirectionalLight().set(0.8f,0.8f,0.75f,-0.4f,-1f,-0.2f);
+        env.add(sun);
+        flashL=new PointLight(); env.add(flashL);
+        fire1=new PointLight(); env.add(fire1);
+        fire2=new PointLight(); env.add(fire2);
+        if(shadow!=null){ shadow.dispose(); shadow=null; }
+        if(q.shadow>0){
+            shadow=new DirectionalShadowLight(q.shadow,q.shadow,80,80,1f,120f);
+            env.shadowMap=shadow;
+            shadow.set(sun.color,sun.direction);
+            if(shadowBatch!=null) shadowBatch.dispose();
+            shadowBatch=new ModelBatch();
+        }
+        staticsDirty=true;
+    }
+
+    void rebuildStatics(){
+        world.buildStatics(statics);
+        staticsDirty=false;
+    }
+
+    public void interact(){
+        World.Build bed=world.nearestBed(player.pos.x,player.pos.z);
+        if(bed!=null){
+            if(weather.night()){
+                weather.skipNight(); player.stam=player.stamMax; player.hp=Math.min(player.maxHp,player.hp+15);
+                hud.toast("تا صبح خوابیدی؛ استقامت کامل شد");
+                snd.event(SoundSynth.E_HEAL);
+            } else hud.toast("فقط شب می‌توان خوابید");
+            return;
+        }
+        World.Node n=world.nearestNode(player.pos.x,player.pos.z,2.6f);
+        if(n!=null) interactNode(n);
+        else hud.toast("چیزی برای تعامل نزدیک نیست");
+    }
+    public void interactNode(World.Node n){
+        switch(n.type){
+            case World.T_TREE: player.inv[Core.R_WOOD]+=2; n.active=false; n.respawn=120; hud.toast("+۲ چوب"); break;
+            case World.T_ROCK: player.inv[Core.R_STONE]+=2; n.active=false; n.respawn=120; hud.toast("+۲ سنگ"); break;
+            case World.T_SCRAP: player.inv[Core.R_METAL]+=2; n.active=false; n.respawn=150; hud.toast("+۲ فلز"); break;
+            case World.T_BARREL: player.inv[Core.R_WATER]+=2; n.active=false; n.respawn=180; hud.toast("+۲ آب"); break;
+            case World.T_CRATE: player.inv[Core.R_FOOD]+=2; n.active=false; n.respawn=240; hud.toast("+۲ غذا"); break;
+            case World.T_LOOT: {
+                int r=MathUtils.random(5);
+                int res=r==0?Core.R_FOOD:r==1?Core.R_WATER:r==2?Core.R_MED:r==3?Core.R_BAND:r==4?Core.R_BATT:Core.R_CHIP;
+                player.inv[res]++; n.active=false; n.respawn=0;
+                hud.toast("غارت: +۱ "+Core.RES_NAMES[res]); break; }
+            case World.T_RADIO: n.active=false; snd.event(SoundSynth.E_RADIO); m.onLoot(n.type); hud.toast("پیام رادیویی دریافت شد"); break;
+            case World.T_GEN:
+                if(player.inv[Core.R_METAL]>=5){ player.inv[Core.R_METAL]-=5; n.active=false; m.onLoot(n.type); hud.toast("ژنراتور تعمیر شد!"); snd.event(SoundSynth.E_CRAFT); }
+                else hud.toast("برای تعمیر به ۵ فلز نیاز داری");
+                return;
+            case World.T_DOC: player.inv[Core.R_DOC]++; n.active=false; m.onLoot(n.type); hud.toast("سند محرمانه پیدا شد!"); snd.event(SoundSynth.E_PICK); break;
+            case World.T_SAMPLE: player.inv[Core.R_SAMPLE]++; n.active=false; m.onLoot(n.type); hud.toast("نمونهٔ ویروس برداشته شد"); snd.event(SoundSynth.E_PICK); break;
+            case World.T_FORM: player.inv[Core.R_FORM]++; n.active=false; m.onLoot(n.type); hud.toast("قطعهٔ فرمول پیدا شد!"); snd.event(SoundSynth.E_PICK); break;
+            case World.T_NPC: n.active=false; m.onRescue(); hud.toast("بازمانده نجات یافت!"); snd.event(SoundSynth.E_HEAL); break;
+        }
+        staticsDirty=true;
+        SaveSystem.I.saveAsync(collect());
+    }
+
+    public void respawn(){
+        player.dead=false;
+        player.hp=player.maxHp*0.6f;
+        player.hunger=60; player.thirst=60; player.bleeding=false;
+        player.pos.set(World.SHX,0,World.SHZ);
+        for(int i=0;i<Core.RES_N;i++) player.inv[i]=(int)(player.inv[i]*0.7f);
+        hud.panel=HUD.P_NONE;
+        SaveSystem.I.saveNow(collect());
+    }
+    public void finishEnding(int idx){
+        SaveData d=collect(); d.ending=idx; SaveSystem.I.saveNow(d);
+        game.setScreen(Menus.ending(game,idx));
+    }
+
+    void update(float dt){
+        if(hud.blocksWorld()){ weather.update(dt*0.2f); return; }
+        player.playTime++;
+        // حرکت نسبی به دوربین
+        float jx=hud.joyX/60f, jy=-hud.joyY/60f;
+        float cy=rig.yaw;
+        float fx=-MathUtils.sin(cy), fz=-MathUtils.cos(cy);
+        float rx=MathUtils.cos(cy), rz=-MathUtils.sin(cy);
+        float mx=rx*jx+fx*jy, mz=rz*jx+fz*jy;
+        player.update(dt,mx,mz,hud.runToggle,world);
+        enemies.update(dt,this);
+        weather.update(dt);
+        m.update(dt);
+        world.update(dt,this);
+        // چراغ‌قوه و آتش‌ها
+        boolean n=weather.night();
+        flashL.position.set(player.pos.x+MathUtils.sin(MathUtils.degreesToRadians*player.yaw)*1.6f,1.5f,
+                player.pos.z+MathUtils.cos(MathUtils.degreesToRadians*player.yaw)*1.6f);
+        flashL.intensity=(player.flashOn&&(q.pointLights>0))?7f:0f;
+        flashL.color.set(1f,0.95f,0.8f,1);
+        int fi=0;
+        for(World.Build b:world.built){
+            if(b.type==World.B_FIRE&&fi<2){
+                PointLight pl=fi==0?fire1:fire2;
+                pl.position.set(b.x,1,b.z);
+                pl.intensity=q.pointLights>0?(3.5f+MathUtils.sin(player.playTime*0.05f)*0.8f):0f;
+                pl.color.set(1f,0.55f,0.2f,1);
+                fi++;
+            }
+        }
+        if(fi==0) fire1.intensity=0;
+        if(fi<2) fire2.intensity=0;
+        env.set(new ColorAttribute(ColorAttribute.AmbientLight,
+                weather.ambient(),weather.ambient(),weather.ambient()*(n?1.25f:1f),1f));
+        sun.color.set(n?0.25f:0.8f*weather.sunIntensity(),n?0.28f:0.8f*weather.sunIntensity(),n?0.4f:0.75f*weather.sunIntensity(),1);
+        sun.direction.set(-0.4f,-1f,n?-0.05f:-0.2f);
+        rig.update(dt,player.pos,world,q);
+        snd.setAmb(weather.windGain,weather.rain,(n?0.5f:0.15f)+(enemies.boss!=null?0.5f:0));
+        // ذخیرهٔ خودکار هر ۱ ثانیه
+        saveTimer+=dt;
+        if(saveTimer>=1f){
+            saveTimer=0;
+            SaveSystem.I.saveAsync(collect());
+            saveFlash=1.2f;
+        }
+        saveFlash=Math.max(0,saveFlash-dt);
+        if(player.dead&&hud.panel!=HUD.P_DEATH&&hud.panel!=HUD.P_ENDING){ hud.panel=HUD.P_DEATH; hud.buildRows(); }
+        shake=Math.max(0,shake-dt*2);
+        if(player.hurtFlash>0.2f) shake=0.5f;
+    }
+
+    public SaveData collect(){
+        SaveData d=new SaveData();
+        d.px=player.pos.x; d.pz=player.pos.z; d.yaw=player.yaw;
+        d.hp=player.hp; d.maxHp=player.maxHp; d.stam=player.stam; d.stamMax=player.stamMax;
+        d.hunger=player.hunger; d.thirst=player.thirst; d.battery=player.battery;
+        d.bleeding=player.bleeding; d.flash=player.flashOn;
+        d.xp=player.xp; d.level=player.level; d.kills=player.kills; d.playTime=player.playTime;
+        d.res=player.inv; d.flags=player.flags;
+        d.storyLevel=m.story; d.storyProg=m.prog;
+        d.sideOn=m.sideOn; d.sideDone=m.sideDone; d.sideProg=m.sideProg;
+        d.seed=world.seed;
+        int n=world.built.size(); d.builds=new int[n*4];
+        for(int i=0;i<n;i++){ World.Build b=world.built.get(i);
+            d.builds[i*4]=b.type; d.builds[i*4+1]=b.x; d.builds[i*4+2]=b.z; d.builds[i*4+3]=b.level; }
+        d.ending=-1;
+        return d;
+    }
+    void apply(SaveData d){
+        player.pos.set(d.px,0,d.pz); player.yaw=d.yaw;
+        player.hp=d.hp; player.maxHp=d.maxHp; player.stam=d.stam; player.stamMax=d.stamMax;
+        player.hunger=d.hunger; player.thirst=d.thirst; player.battery=d.battery;
+        player.bleeding=d.bleeding; player.flashOn=d.flash;
+        player.xp=d.xp; player.level=d.level; player.kills=d.kills; player.playTime=d.playTime;
+        player.inv=d.res; player.flags=d.flags;
+        m.story=d.storyLevel; m.prog=d.storyProg;
+        if(d.sideOn.length==Missions.SIDES.length){ m.sideOn=d.sideOn; m.sideDone=d.sideDone; m.sideProg=d.sideProg; }
+        for(int i=0;i<d.builds.length/4;i++)
+            world.built.add(new World.Build(d.builds[i*4],d.builds[i*4+1],d.builds[i*4+2]));
+    }
+
+    @Override public void render(float delta){
+        float dt=Math.min(delta,0.05f);
+        update(dt);
+        if(staticsDirty) rebuildStatics();
+        float[] fog=weather.fog();
+        Gdx.gl.glClearColor(fog[0]+shake*0.1f,fog[1],fog[2],1);
+        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT|GL20.GL_DEPTH_BUFFER_BIT);
+        // پویا: بازیکن و دشمنان
+        dyn.clear();
+        float vc=q.view*q.view;
+        player.rig().update(player.pos,player.yaw,player.phase,player.attackCd>0.3f?1.6f:0.8f,1f);
+        for(ModelInstance p:player.rig().parts) if(p!=null) dyn.add(p);
+        for(Enemies.Enemy e:enemies.list)
+            for(ModelInstance p:e.rig.parts) if(p!=null) dyn.add(p);
+        // حالت ساخت
+        if(hud.placementType>=0){
+            float ry=MathUtils.degreesToRadians*player.yaw;
+            hud.placeX=player.pos.x+MathUtils.sin(ry)*2.4f;
+            hud.placeZ=player.pos.z+MathUtils.cos(ry)*2.4f;
+            hud.placeOK=world.canPlace(hud.placementType,hud.placeX,hud.placeZ);
+        }
+        // حذف دور
+        renderStatics.clear();
+        for(ModelInstance mi:statics){
+            float dx=mi.transform.getTranslation(new Vector3()).dst2(rig.cam.position);
+            if(dx<vc) renderStatics.add(mi);
+        }
+        if(shadow!=null){
+            shadow.begin(); shadowBatch.render(renderStatics,env); shadowBatch.render(dyn,env); shadow.end();
+        }
+        batch.begin(rig.cam);
+        batch.render(renderStatics,env);
+        batch.render(dyn,env);
+        batch.end();
+        hud.render(new com.badlogic.gdx.graphics.g2d.SpriteBatch()==null?null:hudBatch(),hudShape());
+    }
+    private com.badlogic.gdx.graphics.g2d.SpriteBatch _sb; private com.badlogic.gdx.graphics.glutils.ShapeRenderer _sr;
+    private com.badlogic.gdx.graphics.g2d.SpriteBatch hudBatch(){
+        if(_sb==null) _sb=new com.badlogic.gdx.graphics.g2d.SpriteBatch();
+        return _sb;
+    }
+    private com.badlogic.gdx.graphics.glutils.ShapeRenderer hudShape(){
+        if(_sr==null) _sr=new com.badlogic.gdx.graphics.glutils.ShapeRenderer();
+        return _sr;
+    }
+
+    public Vector2 pointerPos(int pointer){
+        Vector2 v=pointers.get(pointer);
+        if(v==null){ v=new Vector2(); pointers.put(pointer,v); }
+        return v;
+    }
+    @Override public void show(){ Gdx.input.setInputProcessor(this); }
+    @Override public void hide(){ SaveSystem.I.saveNow(collect()); }
+    @Override public void pause(){ SaveSystem.I.saveNow(collect()); }
+    @Override public void resume(){ }
+    @Override public void resize(int width,int height){
+        uiMatrix.setToOrtho2D(0,0,width,height);
+        rig.cam.viewportWidth=width; rig.cam.viewportHeight=height; rig.cam.update();
+    }
+    @Override public void dispose(){
+        SaveSystem.I.saveNow(collect());
+        if(batch!=null) batch.dispose();
+        if(shadowBatch!=null) shadowBatch.dispose();
+        if(shadow!=null) shadow.dispose();
+        world.dispose();
+        CharacterRig.disposeCache();
+        snd.dispose();
+        if(_sb!=null) _sb.dispose(); if(_sr!=null) _sr.dispose();
+    }
+
+    // ورودی
+    @Override public boolean touchDown(int sx,int sy,int pointer,int button){
+        pointerPos(pointer).set(sx,sy);
+        return hud.touchDown(sx,sy,pointer,button);
+    }
+    @Override public boolean touchDragged(int sx,int sy,int pointer){
+        pointerPos(pointer).set(sx,sy);
+        return hud.touchDragged(sx,sy,pointer);
+    }
+    @Override public boolean touchUp(int sx,int sy,int pointer,int button){
+        pointerPos(pointer).set(sx,sy);
+        return hud.touchUp(sx,sy,pointer,button);
+    }
+    @Override public boolean keyDown(int k){
+        if(k==Input.Keys.BACK){
+            if(hud.panel!=HUD.P_NONE){ hud.doAction(HUD.A_CLOSE,0); }
+            else { hud.panel=HUD.P_PAUSE; hud.buildRows(); }
+            return true;
+        }
+        return false;
+    }
+    @Override public boolean keyUp(int k){ return false; }
+    @Override public boolean keyTyped(char c){ return false; }
+    @Override public boolean mouseMoved(int x,int y){ return false; }
+    @Override public boolean scrolled(float x,float y){ return false; }
+}
+
+Menus.java — منوی اصلی، انتخاب کیفیت، راهنما، پایان‌های سه‌گانه:
+java
+
+package ir.em2.emperor;
+
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.InputAdapter;
+import com.badlogic.gdx.InputProcessor;
+import com.badlogic.gdx.Screen;
+import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.graphics.GL20;
+import com.badlogic.gdx.graphics.g2d.SpriteBatch;
+import com.badlogic.gdx.graphics.glutils.ShapeRenderer;
+
+public class Menus {
+    static class SimpleScreen implements Screen, InputProcessor {
+        final EM2Game game; final String title; final String[] items; final int[] acts;
+        final SpriteBatch sb=new SpriteBatch(); final ShapeRenderer sr=new ShapeRenderer();
+        float w,h;
+        SimpleScreen(EM2Game g,String t,String[] it,int[] a){game=g;title=t;items=it;acts=a;}
+        void bg(){
+            w=Gdx.graphics.getWidth(); h=Gdx.graphics.getHeight();
+            Gdx.gl.glClearColor(0.03f,0.03f,0.05f,1);
+            Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+            sr.setProjectionMatrix(sb.getProjectionMatrix());
+            sb.begin();
+            TextUI.draw(sb,title,34,new Color(0.9f,0.85f,0.7f,1),w/2,90,1,true);
+            sb.end();
+        }
+        void items(float startY,float rh){
+            sb.begin();
+            for(int i=0;i<items.length;i++)
+                TextUI.draw(sb,items[i],22,Color.WHITE,w/2,startY+i*rh+38,1,false);
+            sb.end();
+        }
+        int hit(int sx,int sy,float startY,float rh){
+            int idx=(int)((sy-startY)/rh);
+            return (idx>=0&&idx<items.length)?idx:-1;
+        }
+        public void show(){ Gdx.input.setInputProcessor(this); }
+        public void hide(){ }
+        public void pause(){ } public void resume(){ }
+        public void resize(int a,int b){ }
+        public void dispose(){ sb.dispose(); sr.dispose(); }
+        public void render(float d){
+            bg();
+            sr.begin(ShapeRenderer.ShapeType.Filled);
+            sr.setColor(0,0,0,0.4f);
+            for(int i=0;i<items.length;i++) sr.rect(w/2-220,startY()+i*rowH(),440,rowH()-10);
+            sr.end();
+            items(startY(),rowH());
+        }
+        float startY(){ return 130; } float rowH(){ return 72; }
+        public boolean touchDown(int sx,int sy,int p,int b){
+            int idx=hit(sx,sy,startY(),rowH());
+            if(idx>=0){ onItem(acts[idx]); }
+            return true;
+        }
+        void onItem(int a){ }
+        public boolean touchUp(int s,int y,int p,int b){ return true; }
+        public boolean touchDragged(int s,int y,int p){ return true; }
+        public boolean keyDown(int k){
+            if(k==com.badlogic.gdx.Input.Keys.BACK){ game.setScreen(main(game)); return true; }
+            return false; }
+        public boolean keyUp(int k){ return false; }
+        public boolean keyTyped(char c){ return false; }
+        public boolean mouseMoved(int x,int y){ return false; }
+        public boolean scrolled(float x,float y){ return false; }
+    }
+
+    public static SimpleScreen main(EM2Game g){
+        SimpleScreen s=new SimpleScreen(g,"EM..2 — EMPEROR",
+            new String[]{"جهان یک هیولا ساخت؛ حالا هیولا بر جهان حکومت می‌کند.","",
+                SaveSystem.I.hasSave()?"ادامهٔ بازی":"شروع بازی جدید",
+                "شروع بازی جدید","انتخاب کیفیت گرافیکی","تنظیمات","راهنمای بازی","خروج"},
+            new int[]{0,0,1,2,3,4,5,6}){
+            void onItem(int a){
+                switch(a){
+                    case 1: case 2:
+                        SaveData d=(a==1)?SaveSystem.I.load():null;
+                        g.setScreen(new GameScreen(g,d)); break;
+                    case 3: g.setScreen(quality(g)); break;
+                    case 4: g.setScreen(settings(g)); break;
+                    case 5: g.setScreen(guide(g,0)); break;
+                    case 6: Gdx.app.exit(); break;
+                }
+            }
+        };
+        return s;
+    }
+    public static SimpleScreen quality(EM2Game g){
+        Quality sug=Quality.get();
+        SimpleScreen s=new SimpleScreen(g,"انتخاب کیفیت گرافیکی",
+            new String[]{"ضعیف — ۳۰ فریم (گوشی‌های ضعیف)","متوسط — ۴۵ فریم (میان‌رده)","قوی — ۶۰ فریم (قدرتمند)",
+                "پیشنهاد سیستم برای گوشی تو: "+sug.label,"بازگشت"},
+            new int[]{0,1,2,3,4}){
+            void onItem(int a){
+                if(a<=2){ Quality.set(Quality.values()[a]); game.setScreen(main(game)); }
+                else game.setScreen(main(game));
+            }
+        };
+        return s;
+    }
+    public static SimpleScreen settings(EM2Game g){
+        SimpleScreen s=new SimpleScreen(g,"تنظیمات",
+            new String[]{"کیفیت: "+Quality.get().label,"صداها: "+Core.fa((int)(Quality.volS()*100)),
+                "موسیقی: "+Core.fa((int)(Quality.volM()*100)),"بازگشت"},
+            new int[]{0,1,2,3}){
+            void onItem(int a){
+                switch(a){
+                    case 0: Quality.set(Quality.get()==Quality.LOW?Quality.MED:Quality.get()==Quality.MED?Quality.HIGH:Quality.LOW);
+                        game.setScreen(settings(game)); break;
+                    case 1: Quality.setVolS(Quality.volS()>=1?0:Quality.volS()+0.25f); game.setScreen(settings(game)); break;
+                    case 2: Quality.setVolM(Quality.volM()>=1?0:Quality.volM()+0.25f); game.setScreen(settings(game)); break;
+                    default: game.setScreen(main(game));
+                }
+            }
+        };
+        return s;
+    }
+    static final String[][] GUIDE={
+        {"راهنما ۱/۳","جوی‌استیک چپ: حرکت","دکمهٔ حمله: ضربه یا شلیک","دویدن: استقامت مصرف می‌کند","چراغ‌قوه: باتری مصرف می‌کند","دو انگشت: چرخش و بزرگ‌نمایی دوربین"},
+        {"راهنما ۲/۳","غذا و آب مصرف کن تا نمری","بانداژ زخم را درمان می‌کند","منابع: درخت، سنگ، تیلهٔ فلزی","غارت صندوق‌های ساختمان‌ها","شب‌ها خطرناک‌تر از روز است"},
+        {"راهنما ۳/۳","میز کار، ساخت پیشرفته را باز می‌کند","انبار، جمع‌آوری خودکار می‌دهد","تخت: خواب تا صبح","ذخیرهٔ خودکار هر ۱ ثانیه","بازی کاملاً آفلاین است"},
+    };
+    public static SimpleScreen guide(EM2Game g,int page){
+        String[] lines=GUIDE[page%GUIDE.length];
+        String[] items=new String[lines.length+1];
+        System.arraycopy(lines,0,items,0,lines.length);
+        items[lines.length]="بعدی / بازگشت";
+        SimpleScreen s=new SimpleScreen(g,lines[0],items,new int[items.length]){
+            void onItem(int a){ game.setScreen(guide(game,(page+1)%GUIDE.length)); }
+            public boolean keyDown(int k){
+                if(k==com.badlogic.gdx.Input.Keys.BACK){ game.setScreen(main(game)); return true; }
+                return false; }
+        };
+        return s;
+    }
+    static final String[][] ENDINGS={
+        {"پایان اول","ماشین‌های پروژهٔ EMPEROR را با انفجار فرستاده‌های خودش نابودی کردی.",
+         "سالونه‌ها خاموش شد، شبکهٔ امپراطور از هم پاشید.",
+         "ویروس دیگر تکثیر نمی‌شود؛ اما پادزهر هرگز ساخته نشد.",
+         "بازماندگان در تاریکی ادامه می‌دهند... و جم، آرام آرام سبز می‌شود."},
+        {"پایان دوم","فرمول را کامل کردی و پادزهر را در شبکهٔ آب شهر جم رها کردی.",
+         "موجودات جهش‌یافته یکی‌یکی به حالت انسان بازگشتند.",
+         "سال‌ها بعد، کودکان در مدرسهٔ جم نام تو را می‌خوانند.",
+         "حقیقت EMPR2 در آرشیو می‌ماند تا هرگز تکرار نشود."},
+        {"پایان مخفی","به‌جای نابودی، سیستم امپراطور را فعال نگه داشتی.",
+         "هوش مرکزی رو به تو می‌کند: «سازندهٔ بعدی تو باش.»",
+         "حقیقت وحشتناک‌تر: امپراطور فقط نگهبان بود؛ سازندهٔ واقعی... هنوز زنده است.",
+         "و حالا تو صدای آن صندلی هستی. جهان، هیولای بعدی را می‌سازد."},
+    };
+    public static Screen ending(EM2Game g,int idx){
+        String[] e=ENDINGS[MathUtils_clamp(idx)];
+        SimpleScreen s=new SimpleScreen(g,e[0],
+            new String[]{e[1],e[2],e[3],"EM..2 — EMPEROR — امپراطور","بازگشت به منو"},
+            new int[]{0,0,0,0,0}){
+            void onItem(int a){ game.setScreen(main(game)); }
+            public boolean touchDown(int sx,int sy,int p,int b){ game.setScreen(main(game)); return true; }
+        };
+        return s;
+    }
+    static int MathUtils_clamp(int i){ return Math.max(0,Math.min(2,i)); }
+}
+
+EM2Game.java
+java
+
+package ir.em2.emperor;
+
+import com.badlogic.gdx.Game;
+
+public class EM2Game extends Game {
+    @Override public void create(){ setScreen(Menus.main(this)); }
+    @Override public void dispose(){ TextUI.disposeAll(); super.dispose(); }
+}
+
+۴) گرفتن فایل APK — دو راه بدون کدنویسی
+
+راه اول (کاملاً بدون نصب نرم‌افزار):
+
+    به github.com برو و یک Repository جدید عمومی بساز.
+    تمام فایل‌ها و پوشه‌ها را دقیقاً با همین ساختار آپلود کن (Add file → Upload files).
+    تب Actions → کار «ساخت بازی EM..2 - EMPEROR» خودکار اجرا می‌شود.
+    پس از پایان (۵–۸ دقیقه)، از همان اجرا، فایل EM2-EMPEROR-APK را دانلود کن.
+    فایل APK را به گوشی بفرست و نصب کن (اجازهٔ «نصب برنامه‌های ناشناس» را یک بار بده).
+
+راه دوم (اندروید استودیو):
+
+    پوشهٔ پروژه را باز کن (Open).
+    اگر پرسید Gradle، نسخهٔ ۸.۹ را انتخاب کن؛ صبر کن Sync تمام شود.
+    منوی Build → Build Bundle(s)/APK(s) → Build APK(s).
+    APK در android/build/outputs/apk/debug/ ساخته می‌شود.
+
+۵) گزارش شفاف (طبق بند ۱۷ دستور شما)
+
+تحویل‌شده و واقعی: موتور سه‌بعدی از بالا با زاویهٔ مورب، چرخش/زوم/برخورد دوربین، ۱۰ دشمن با هوش مصنوعی متفاوت، ۲۰ مرحله با متن و اهداف فارسی، ۲۵ مأموریت جانبی، جمع‌آوری/ساخت/ارتقا/کوله‌پشتی/گرسنگی/تشنگی/استقامت/زخم/XP، پناهگاه و پنج نوع ساختمان با ارتقای نقش‌دار، ذخیرهٔ خودکار هر ۱ ثانیه + اتمی + پشتیبان + پس‌زمینه، سه کیفیت + تشخیص خودکار + حفظ انتخاب، شب/روز/باران/طوفان/چراغ‌قوه با باتری، سه پایان متفاوت، رابط ۱۰۰٪ فارسی راست‌چین، آفلاین کامل (بدون حتی یک مجوز اینترنت)، حجم تخمینی APK ≈ ۱۵–۲۵ مگابایت (بسیار کمتر از ۱ گیگ).
+
+شفاف‌سازی‌های فنی: ۱) مدل‌ها و صداها رویه‌ای هستند (انیمیشن پیکره‌ای ساده + صدای سنتزی) — کیفیت «قوی» سایهٔ پویا و نور نقطه‌ای دارد ولی «مه حجمی» روی OpenGL ES موبایل شبیه‌سازی شده است. ۲) چیدمان نقشه بر اساس جغرافیای کلی جم طراحی تقریبی شده است؛ هیچ مکان ساختگی به‌عنوان مکان واقعی معرفی نشده. ۳) من نمی‌توانم از داخل گفتگو کامپایل یا تست روی دستگاه انجام دهم — اگر در Build خطا دیدی، متن خطا را برایم بفرست تا فایل مربوطه را اصلاح کنم.
+
+شعار روی منو حک شده: «جهان یک هیولا ساخت؛ حالا هیولا بر جهان حکومت می‌کند.»
+بازی الان کجاست 
+GLM-5.3-FlashMax
+Generated by AI. For reference only.
+Tech Blog
+Contact us
+Terms of Service
+and
+Privacy Policy
+
